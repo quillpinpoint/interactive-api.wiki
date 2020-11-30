@@ -2,7 +2,7 @@
 
 # Welcome to the Quill API Wiki
 
-Use the page navigation on the right. Authentication is the best place to start.
+Quill provides a number of APIs for Application Integrators. Use the page navigation on the right. Authentication is the best place to start.
 
 This documentation is work in progress so please bear with us.
 
