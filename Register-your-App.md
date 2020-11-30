@@ -1,4 +1,4 @@
 Please complete our form and we will register your App
 
-<https://docs.google.com/forms/d/e/1FAIpQLScwaAj0S7jHWEpQdi-dpjsnczYlBnFhxKoMWNZw1GoYvvN4DA/viewform>
+<https://forms.gle/WWr7r2eBWYuPYyWV8>
 
