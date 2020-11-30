@@ -1,4 +1,4 @@
-# Getting started
+# Getting started with Authentication & Authorisation
 
 Before you can get started with any of Quill’s APIs, we need to register your Application within our Authentication service but, before we can do that, you need to tell us which "auth flow" is suitable for you.
 
