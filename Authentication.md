@@ -2,7 +2,7 @@
 
 Before you can get started with any of Quill’s APIs, we need to register your Application within our Authentication service but, before we can do that, you need to tell us which "auth flow" is suitable for you.
 
-This document describes how Quill’s authentication works and the auth flows we provide. Once you have decided which is appropriate for your needs, please [complete our form](https://forms.gle/WWr7r2eBWYuPYyWV8)
+This document describes how Quill’s authentication works and the auth flows we provide. Once you have decided which is appropriate for your needs, please [register your app](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
 # Introduction
 
