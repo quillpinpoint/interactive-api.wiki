@@ -132,8 +132,6 @@ Postman handles much of the complexity around this authorization flow for you, s
 | Client Auth   | send as basic auth header |
 
 *Also, select "Request Headers" from the Add auth data drop down list*
-Screenshot
-![screenshot](https://storage.googleapis.com/quill-downloads-public/API/postman-auth-example-1.png)
 
 # Appendix 2: Useful links & examples
 
