@@ -133,8 +133,6 @@ Postman handles much of the complexity around this authorization flow for you, s
 
 *Also, select "Request Headers" from the Add auth data drop down list*
 
-Purpose of the State property: https://auth0.com/docs/protocols/state-parameters
-
 # Appendix 2: Useful links & examples
 
 Authorisation Code versus Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
@@ -146,5 +144,7 @@ Further Authorization Code Flow info here: [https://developer.okta.com/blog/2018
 Regarding "State" & “N.Once” values:
 
 [https://stackoverflow.com/questions/46844285/difference-between-oauth-2-0-state-and-openid-nonce-parameter-why-state-cou/46859861#46859861](https://stackoverflow.com/questions/46844285/difference-between-oauth-2-0-state-and-openid-nonce-parameter-why-state-cou/46859861#46859861)
+[https://auth0.com/docs/protocols/state-parameters](https://auth0.com/docs/protocols/state-parameters)
+
 
 Further reading on OAUTH2 can be found here: [https://swagger.io/docs/specification/authentication/oauth2/](https://swagger.io/docs/specification/authentication/oauth2/)
