@@ -11,7 +11,7 @@ Requests to all Quill APIs are made via HTTPS and each request must be authentic
 Here’s a curl example that returns a list of "Fee Earners" from our CRM API, where {token} must be replaced with a valid bearer token, and {tenantId} must be replaced with a valid Tenant Identifier (which is unique to each Law Firm):
 
 ```bash
-curl --location --request GET 'https://api.ourdomain.co.uk/quillapi5/feeearners' \
+curl --location --request GET 'https://api.{quill-domain}/quillapi5/feeearners' \
  --header 'clientId: {tenantId}' \
  --header 'Accept: application/Json' \
  --header 'Authorization: Bearer {token}'
@@ -71,10 +71,10 @@ Once again, we strongly recommend you use mature and trusted third party librari
 
 | Title | Description | Scope | Root |
 | --- | --- | --- | --- |
-| Discovery | An endpoint provided for discovering the URLs below programmatically | N/A | https://discovery.ourdomain.co.uk/default.json |
-| Auth API  | Retrieve a bearer token via one of our two optional "flows" | openid | https://auth.ourdomain.co.uk/ |
-| CRM API   | Create & Edit Clients, Cases & Contacts + also create simple time sheet items | crmwebservice | https://api.ourdomain.co.uk/quillapi5/ |
-| Money API | Create bills, disbursements etc. | interactivewebservice | https://i3.ourdomain.co.uk/api/ |
+| Discovery | An endpoint provided for discovering the URLs below programmatically | N/A | https://discovery.{quill-domain}/default.json |
+| Auth API  | Retrieve a bearer token via one of our two optional "flows" | openid | https://auth.{quill-domain}/ |
+| CRM API   | Create & Edit Clients, Cases & Contacts + also create simple time sheet items | crmwebservice | https://api.{quill-domain}/quillapi5/ |
+| Money API | Create bills, disbursements etc. | interactivewebservice | https://i3.{quill-domain}/api/ |
 
 ## Targeting the right Tenant (our mutual client)
 
@@ -83,7 +83,7 @@ As shown in the example at the beginning of this doc, the "CRM API" requires tha
 However, the "Money API" works differently and instead requires a unique “TenantURI” within the URI web address. For example, this request retrieves a list of tax rates (vat codes):
 
 ```bash
-curl --location --request GET 'https://i3.ourdomain.co.uk/api/{tenantUri}/Money/TaxRates/' \
+curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Money/TaxRates/' \
 --header 'Accept: application/Json' \
 --header 'Authorization: Bearer {token}'
 ```
@@ -91,7 +91,7 @@ curl --location --request GET 'https://i3.ourdomain.co.uk/api/{tenantUri}/Money/
 Note that the "TenantUri" can be discovered by pointing at the API root:
 
 ```bash
-curl --location --request GET 'https://i3.ourdomain.co.uk/api/' \
+curl --location --request GET 'https://i3.{quill-domain}/api/' \
 --header 'Accept: application/Json' \
 --header 'Authorization: Bearer {token}'
 ```
@@ -112,7 +112,7 @@ This returns a json file containing the Tenant(s) - usually one - that the user 
 }
 ```
 
-So, given your TenantId, you can extract the "UriName" from that json document and use it to construct a valid URL e.g. https://i3.ourdomain.co.uk/api/abc-law-ltd/Money/TaxRates/
+So, given your TenantId, you can extract the "UriName" from that json document and use it to construct a valid URL e.g. https://i3.{quill-domain}/api/abc-law-ltd/Money/TaxRates/
 
 # Appendix 1: Quick Start with Postman
 
@@ -123,8 +123,8 @@ Postman handles much of the complexity around this authorization flow for you, s
 | key | value |
 | --- | --- |
 | Grant type    | Authorization Code |
-| Auth URL      | https://auth.ourdomain.co.uk/core/connect/authorize |
-| Access URL    | https://auth.ourdomain.co.uk/core/connect/token |
+| Auth URL      | https://auth.{quill-domain}/core/connect/authorize |
+| Access URL    | https://auth.{quill-domain}/core/connect/token |
 | Client Id     | {your-application-client-id} |
 | Client Secret | {your-application-client-secret} |
 | Scope         | openid crmwebservice interactivewebservice |
@@ -132,6 +132,8 @@ Postman handles much of the complexity around this authorization flow for you, s
 | Client Auth   | send as basic auth header |
 
 *Also, select "Request Headers" from the Add auth data drop down list*
+
+Purpose of the State property: https://auth0.com/docs/protocols/state-parameters
 
 # Appendix 2: Useful links & examples
 
