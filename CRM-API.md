@@ -1,9 +1,5 @@
 Use the CRM API to get, search, create & update clients, cases, & contacts in Quill Interactive
 
-<https://downloads.quill-interactive.co.uk/API/quill-crm-api-DRAFT.pdf>
-
-# TODO - convert above DRAFT pdf into mark down
-
 # CRM API (Clients & Cases)
 
 The CRM API provides integrators with the following Client and Case features:
@@ -204,10 +200,8 @@ example:
 
 * Client.Code
 * Contact.Code
-* Case.Code (if you created a case whilst creating a client, this is the unique case code as
-seen by the user)
-* Case.OrqaId (if you created a case whilst creating a client, this is a “new style” internal
-case Id that other Quill endpoints may require)
+* Case.Code (if you created a case whilst creating a client, this is the unique case code as seen by the user)
+* Case.OrqaId (if you created a case whilst creating a client, this is a “new style” internal case Id that other Quill endpoints may require)
 
 You should store these Id’s against the equivalent entity in your own CMS for mapping purposes.
 
@@ -262,3 +256,23 @@ TODO
 * Status: 500 = Fail
 
 ***
+
+# Archive a Case
+##  Description
+The `/Archive` endpoint allows integrators to mimic the same functionality as the Case Archive screen in Interactive.
+This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
+![](https://storage.googleapis.com/quill-images-public/api/i3-archiving.png)
+
+## `POST /Archive` Endpoint & Parameters
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| Code | str (12) | **Required.** Case code |
+| ArchiveNumber | str (10) | |
+| Location | str (20) | |
+| BoxNumber | str (10) | |
+
+
+***
+A PDF version of this doc:
+<https://downloads.quill-interactive.co.uk/API/quill-crm-api-DRAFT.pdf>
