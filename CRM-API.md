@@ -194,7 +194,7 @@ curl --location --request POST 'https://api.ourdomain.com/quillapi5/clients' \
 }'
 ```
 
-# Response
+## Response
 
 * Status: 200 = Success
 * Status: 500 = Fail
@@ -210,6 +210,8 @@ seen by the user)
 case Id that other Quill endpoints may require)
 
 You should store these Id’s against the equivalent entity in your own CMS for mapping purposes.
+
+***
 
 # Create a new Case (for an existing Client)
 
@@ -241,4 +243,22 @@ The `/Cases` endpoint allows integrators to mimic the same functionality as the 
 | Source | Lookup |  |
 | Notes | str (250) |  |
 
-## Phone object parameters
+# Example
+
+```bash
+curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/cases' \
+--header 'clientId: {your-tenant-id-here}' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {your-token}' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+TODO
+}'
+```
+
+## Response
+
+* Status: 200 = Success
+* Status: 500 = Fail
+
+***
