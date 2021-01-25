@@ -17,6 +17,8 @@ This API was designed prior to REST becoming popular, so although the data paylo
 # Visual Entity Model
 ![](https://storage.googleapis.com/quill-images-public/api/crmapi-entities.png)
 
+#v2
+![crmapi-entities](https://user-images.githubusercontent.com/1309162/105722598-bd53ad00-5f1d-11eb-8bd7-007f55658bd8.png)
 
 # Create a New Client
 
