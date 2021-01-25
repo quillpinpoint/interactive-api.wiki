@@ -79,4 +79,21 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
-| Line1 | str (35) | **Required.**  |
+| Line1 | str (35) | **Required.** |
+| Line2 | str (35) |   |
+| Town | str (35) |   |
+| County | str (35) |   |
+| Postcode | str (35) | **Required.** |
+| Country | Lookup | Defaults to UK if omitted |
+| Salutation | str (100) |   |
+| AddressName | str (100) |   |
+| DxNumber | str (10) |   |
+| DxDistrict | str (20) |   |
+
+## Phone object parameters
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| AreaCode | str (6) |  |
+| Phone | str (15) | **Required.** |
+
