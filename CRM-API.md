@@ -260,7 +260,8 @@ TODO
 ##  Description
 The `/Archive` endpoint allows integrators to mimic the same functionality as the Case Archive screen in Interactive.
 This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
-![](https://storage.googleapis.com/quill-images-public/api/i3-archiving.png)
+![i3-archiving](https://user-images.githubusercontent.com/1309162/105722903-0e63a100-5f1e-11eb-9a08-c8802f934104.png)
+
 
 ## `POST /Archive` endpoint & parameters
 
