@@ -97,3 +97,41 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 | AreaCode | str (6) |  |
 | Phone | str (15) | **Required.** |
 
+# Example A - create a new “Individual” client
+__TIP: "ClientId” header = TenantId__
+
+```bash
+curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/clients' \
+--header 'clientId: {your-tenant-id-here}' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {your-token}' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+ "Description": "Bloggs Joe Mr",
+ "_contacts": [
+ {
+ "LastName": "Bloggs",
+ "FirstName": "Joe",
+ "Title": "Mr",
+ "EMail1": "joe.bloggs@mydomain.co.uk",
+ "JobTitle": "Software Developer",
+ "Organisation": "ACME Legal Ltd",
+ "NI": "NH123456A",
+ "BirthDate": "1995-04-30",
+ "_homeAddress": {
+ "AddressName": "Mr J Bloggs",
+ "Salutation": "Mr Bloggs",
+ "Line1": "25 Park Drive",
+ "Line2": "Bury",
+ "Town": "Manchester",
+ "Postcode": "AB1 2CD"
+ },
+ "_homePhoneNumber": {
+ "AreaCode": "01234",
+ "Phone": "567890"
+ }
+ }
+ ]
+}'
+```
+
