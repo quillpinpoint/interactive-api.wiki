@@ -23,7 +23,7 @@ The `/Clients` endpoint allows integrators to mimic the same functionality as th
 
 This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
 
-![](https://storage.googleapis.com/quill-images-public/api/i3-client-summary.png)
+![i3-client-summary](https://user-images.githubusercontent.com/1309162/105723175-64d0df80-5f1e-11eb-9f88-90d0e02aa451.png)
 
 **_TIP: it is also possible to create a Case (or Cases) whilst creating a new Client, within the same_**
 **_request._**
@@ -210,7 +210,7 @@ You should store these Id’s against the equivalent entity in your own CMS for 
 
 The `/Cases` endpoint allows integrators to mimic the same functionality as the create new case screens in Interactive. It supports creation of non-legal aid cases only & financial data is NOT supported in this API (see Money API for that).
 
-![](https://storage.googleapis.com/quill-images-public/api/i3-case-summary.png)
+![i3-case-summary](https://user-images.githubusercontent.com/1309162/105723164-61d5ef00-5f1e-11eb-8a44-90b5994b4265.png)
 
 ## Lookup dependencies
 * Branches
@@ -298,7 +298,7 @@ TODO
 The `/TimeRecording` endpoint allows an integrator to mimic the same functionality as the record time screens in Interactive.
 This screenshot shows which fields are expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
 
-![](https://storage.googleapis.com/quill-images-public/api/i3-time.png)
+![i3-time](https://user-images.githubusercontent.com/1309162/105723183-67333980-5f1e-11eb-805d-dcfc414bfe47.png)
 
 Lookup dependencies
 * FeeEarners
