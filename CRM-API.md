@@ -37,9 +37,7 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 * Countries
 * Nationalities
 
-## Endpoint & Parameters
-
-`POST /Clients`
+## `POST /Clients` Endpoint & Parameters
 
 | Name  | Type  | Description | 
 | ----- | ----- | ----------- |
@@ -54,3 +52,31 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 | VatRegistered| str (20) | Only relevant if IsCompany=True |
 | CertificateRegistration Number | str (20) | Only relevant if IsCompany=True |
 
+## Contact object parameters
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| LastName | str(30) | **Required.** |
+| FirstName | str(30) |  |
+| Title | str(15) |  |
+| Nationality | Lookup | Defaults to British if omitted |
+| NI | str(20) | National Insurance Number |
+| BirthDate | Date | Format "YYYY-MM-DD" |
+| IsDeceased | Boolean |  |
+| Gender | Int | 0 = Male, 1 = Female, 2 = Other |
+| JobTitle | str(30)|  |
+| EMail1 | str(50)|  |
+| EMail2 | str(50)|  |
+| _workAddress | Address Object |  |
+| _homeAddress | Address Object |  |
+| _billingAddress | Address Object |  |
+| _workPhoneNumber | Phone Object |  |
+| _mobilePhoneNumber | Phone Object |  |
+| _homePhoneNumber | Phone Object |  |
+
+
+## Address object parameters
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| Line1 | str (35) | **Required.**  |
