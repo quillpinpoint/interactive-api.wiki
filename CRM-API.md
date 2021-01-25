@@ -193,3 +193,20 @@ curl --location --request POST 'https://api.ourdomain.com/quillapi5/clients' \
     ]
 }'
 ```
+
+# Response
+
+* Status: 200 = Success
+* Status: 500 = Fail
+
+A successful response contains a full JSON object graph which includes Quill’s auto generated Id’s. For
+example:
+
+* Client.Code
+* Contact.Code
+* Case.Code (if you created a case whilst creating a client, this is the unique case code as
+seen by the user)
+* Case.OrqaId (if you created a case whilst creating a client, this is a “new style” internal
+case Id that other Quill endpoints may require)
+
+You should store these Id’s against the equivalent entity in your own CMS for mapping purposes.
