@@ -33,7 +33,7 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 * Countries
 * Nationalities
 
-## `POST /Clients` Endpoint & Parameters
+## `POST /Clients` endpoint & parameters
 
 | Name  | Type  | Description | 
 | ----- | ----- | ----------- |
@@ -63,12 +63,12 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 | JobTitle | str(30)|  |
 | EMail1 | str(50)|  |
 | EMail2 | str(50)|  |
-| _workAddress | Address Object |  |
-| _homeAddress | Address Object |  |
-| _billingAddress | Address Object |  |
-| _workPhoneNumber | Phone Object |  |
-| _mobilePhoneNumber | Phone Object |  |
-| _homePhoneNumber | Phone Object |  |
+| _workAddress | Address obj|  |
+| _homeAddress | Address obj|  |
+| _billingAddress | Address obj|  |
+| _workPhoneNumber | Phone obj|  |
+| _mobilePhoneNumber | Phone obj|  |
+| _homePhoneNumber | Phone obj|  |
 
 
 ## Address object parameters
@@ -220,7 +220,7 @@ The `/Cases` endpoint allows integrators to mimic the same functionality as the 
 * Partners
 * Sources
 
-## `POST /Cases` Endpoint & Parameters
+## `POST /Cases` endpoint & parameters
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
@@ -263,7 +263,7 @@ The `/Archive` endpoint allows integrators to mimic the same functionality as th
 This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
 ![](https://storage.googleapis.com/quill-images-public/api/i3-archiving.png)
 
-## `POST /Archive` Endpoint & Parameters
+## `POST /Archive` endpoint & parameters
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
@@ -272,7 +272,154 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 | Location | str (20) | |
 | BoxNumber | str (10) | |
 
+## Example
+
+Assuming Case.Code is known:
+
+```bash
+curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/archive \
+--header 'clientId: {your-tenant-id-here}' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {your-token}' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+TODO
+}'
+```
+
+## Response
+
+* Status: 200 = Success
+* Status: 500 = Fail
 
 ***
-A PDF version of this doc:
-<https://downloads.quill-interactive.co.uk/API/quill-crm-api-DRAFT.pdf>
+
+# Record Time
+The `/TimeRecording` endpoint allows an integrator to mimic the same functionality as the record time screens in Interactive.
+This screenshot shows which fields are expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
+
+![](https://storage.googleapis.com/quill-images-public/api/i3-time.png)
+
+Lookup dependencies
+* FeeEarners
+* WorkTypes & RateSchemes
+
+## `POST /TimeRecording` endpoint & parameters
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| OrqaCaseId | str (25) | Unlike other requests, the case is not identified by the "Case.Code" here. Instead you need the "OrqaCaseId" |
+| Description | str (160) | |
+| Created| DateTime | |
+| IgnoreTimeLimit | bool | |
+| FeeEarnerCode | int | |
+| WorkTypeCode | str(6) | |
+| RateSchemeCode | int | |
+| Units | int | |
+| Notes | str(999) | |
+
+## Example
+
+Assuming Case.Code is known:
+
+```bash
+curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/timerecording \
+--header 'clientId: {your-tenant-id-here}' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {your-token}' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+TODO
+}'
+```
+
+# TODO:
+GET /WorkTypeCacheItems?islegalAid={true/false}&FE={fecode}&rateschemecode={rateschemecode}
+GET /WorkTypes/{fecode}
+GET /ValidWorkTypes/{FE} which seems to do exactly the same!
+GET /FeeEarnerValidWorkTypes/{array of FE codes} which is the same but for multiple FEs
+
+## Response
+
+* Status: 200 = Success
+* Status: 500 = Fail
+
+
+# Case Search
+
+Allows integrators to search for existing Cases
+
+## Endpoints & parameters
+### GET /Cases/{code}
+### GET /Cases/StartingWith/{description}
+### GET /Cases/VendorCode/{vendorCode}
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| OrqaId | str (25) | A newer internal case Id that we use at Quill |
+| Code | str(12) | The traditional Quill case code as seen and used by the end user |
+| VendorCode | str(25) | The equivalent case code from your system, that you sent when creating the case |
+| Description | str (50) | |
+| Client | obj | An object containing client information |
+| DateOpened | Date | |
+| Branch | Lookup |  |
+| FeeEarner | Lookup |  |
+| Partner | Lookup |  |
+| CaseType | Lookup |  |
+| IsLegalAid | bool |  |
+| IsArchived | bool |  |
+| DateClosed | Date | |
+| etc.| | |
+
+## Response 
+Status: 201 (Created) if successful
+Status: 400 (Bad Request) if any of the following occur:
+* The displayCode provided is not found within the system
+* The total amount provided is 0
+Status: 500 Fail
+
+# List Clients created since date/time
+
+This endpoint allows integrators to get a list of Clients created since a given date & is typically used by integrators who need to synchronise clients/cases created within Quill with another system
+
+## `GET /Clients/Changed/?since={when}` endpoint & parameters
+
+# List Cases created since date/time
+
+This endpoint allows integrators to get a list of Cases created since a given date & is typically used by integrators who need to synchronise clients/cases created within Quill with another system
+
+## `GET /Cases/Changed/?since={when}` endpoint & parameters
+
+*** 
+
+# Lookups
+GET /Branches
+GET /Countries
+GET /CaseTypes
+GET /FeeEarners
+GET /Nationalities
+GET /Partners
+GET /Sources
+
+## Example
+
+```bash
+curl --location --request GET 'https://api.ourdomain.co.uk/quillapi5/feeearners' \
+--header 'clientId: {tenandId}' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {token}'
+```
+
+# PUT (Updates)
+
+The CRM API also allows updating of existing Client & Cases to some extent, by issuing PUT requests with valid Id’s.
+
+This would allow, for example, changing a client name, changing a case description, adding new cases to existing clients, adding new contacts to existing clients, etc.
+
+Rather than attempt to document all these various scenarios here, please let us know what you’re looking for and we can provide specific examples for you. 
+
+Some functions, like TimeRecording and Archiving, are POST only.
+
+
+***
+END
