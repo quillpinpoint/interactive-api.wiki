@@ -334,10 +334,10 @@ TODO
 ```
 
 # TODO:
-GET /WorkTypeCacheItems?islegalAid={true/false}&FE={fecode}&rateschemecode={rateschemecode}
-GET /WorkTypes/{fecode}
-GET /ValidWorkTypes/{FE} which seems to do exactly the same!
-GET /FeeEarnerValidWorkTypes/{array of FE codes} which is the same but for multiple FEs
+* GET /WorkTypeCacheItems?islegalAid={true/false}&FE={fecode}&rateschemecode={rateschemecode}
+* GET /WorkTypes/{fecode}
+* GET /ValidWorkTypes/{FE} which seems to do exactly the same!
+* GET /FeeEarnerValidWorkTypes/{array of FE codes} which is the same but for multiple FEs
 
 ## Response
 
