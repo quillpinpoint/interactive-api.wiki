@@ -15,9 +15,6 @@ The CRM API provides integrators with the following Client and Case features:
 This API was designed prior to REST becoming popular, so although the data payloads are JSON, this API is not strictly RESTful. However, examples are provided to help you get started.
 
 # Visual Entity Model
-![](https://storage.googleapis.com/quill-images-public/api/crmapi-entities.png)
-
-#v2
 ![crmapi-entities](https://user-images.githubusercontent.com/1309162/105722598-bd53ad00-5f1d-11eb-8bd7-007f55658bd8.png)
 
 # Create a New Client
