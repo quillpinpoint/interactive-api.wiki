@@ -57,7 +57,7 @@ This flow is simpler to implement than the one above but is suited to **native a
 
 The payback is that the token lifetime is shorter (approx 18 hours) after which it must be renewed. In real life, this simply equates the user logging in once per day, which in our experience is totally  acceptable.
 
-Once you have confirmed that you require Implicit Flow, **we need to register your App**,** **after which we will provide you with the following values:
+Once you have decided you require Implicit Flow and completed our register your App form, we will provide you with the following values:
 
 | var | Description |
 | --- | ----------- |
