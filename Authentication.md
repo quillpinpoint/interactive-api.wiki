@@ -21,7 +21,7 @@ curl --location --request GET 'https://api.{quill-domain}/quillapi5/feeearners' 
 
 As alluded to above, at Quill, we use the term "Tenant" to refer to our clients. We generate unique TenantId’s for each Law Firm. We will provide you with our mutual client’s TenantId, which you must include in CRM API requests as per the example above.
 
-For legacy reasons, please note the TenantId is sent in a header called "ClientId" which should not be confused with your Application’s “client_id” which identifies your app and is required to get a bearer token.
+> PLEASE NOTE: For legacy reasons, the TenantId is sent in a header called "ClientId" which should not be confused with your Application’s “client_id” which identifies your app and is required to get a bearer token.
 
 # Getting a bearer token 
 
