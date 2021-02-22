@@ -351,6 +351,9 @@ Allows integrators to search for existing Cases
 
 ## Endpoints & parameters
 ### GET /Cases/{code}
+
+`https://api.{{domain}}/quillapi5/cases?code=CRU0011`
+
 ### GET /Cases/StartingWith/{description}
 ### GET /Cases/VendorCode/{vendorCode}
 
