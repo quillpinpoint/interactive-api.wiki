@@ -133,7 +133,7 @@ Postman handles much of the complexity around this authorization flow for you, s
 
 *Also, select "Request Headers" from the Add auth data drop down list*
 
-# Appendix 2: Useful links & examples
+# Appendix 2: Further reading
 
 Authorisation Code versus Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
 
