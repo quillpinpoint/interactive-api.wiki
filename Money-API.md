@@ -63,7 +63,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 
 ![money-office-debits](https://user-images.githubusercontent.com/1309162/111624204-4cc16200-87e3-11eb-84e3-5fca2c7a2600.png)
 
-## `POST /api/{tenant-uri}/money/office/debits/` endpoint & parameters
+## `POST /api/{tenant-uri}/money/office/debits/`
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
@@ -133,7 +133,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 * Payment Method Id: GET /Money/PaymentMethods
 * Bank Account Id: GET /Money/BankAccounts
 
-## `POST /api/{tenant-uri}/money/client/debits/` endpoint & parameters
+## `POST /api/{tenant-uri}/money/client/debits/`
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
@@ -176,7 +176,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 
 ![money-office-credits](https://user-images.githubusercontent.com/1309162/111624388-86926880-87e3-11eb-9bfb-b7ac13b49bba.png)
 
-## `POST /api/{tenant-uri}/money/office/credits/` endpoint & parameters
+## `POST /api/{tenant-uri}/money/office/credits/`
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
@@ -221,7 +221,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 
 ![money-client-credits](https://user-images.githubusercontent.com/1309162/111624433-9611b180-87e3-11eb-891c-e43a526763d0.png)
 
-## `POST /api/{tenant-uri}/money/client/credits/` endpoint & parameters
+## `POST /api/{tenant-uri}/money/client/credits/`
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
