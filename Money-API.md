@@ -260,7 +260,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 * `GET /Money/DisbursementTypes`
 * `GET /Money/DisbursementCategories`
 * `GET /Money/ExpenseTypes`
-* `GET /Money/TaxRates`
+* `GET /Money/TaxRates` example: https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-tax-rates
 * `GET /Money/Suppliers`
 * `GET /Money/Nominals`
 
