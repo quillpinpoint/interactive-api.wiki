@@ -260,9 +260,16 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 * `GET /Money/DisbursementTypes`
 * `GET /Money/DisbursementCategories`
 * `GET /Money/ExpenseTypes`
-* `GET /Money/TaxRates` https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-tax-rates
+* `GET /Money/TaxRates`
 * `GET /Money/Suppliers`
 * `GET /Money/Nominals`
+
+## Example:
+```
+curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Money/TaxRates/' \
+--header 'Accept: application/Json' \
+--header 'Authorization: Bearer {token}'
+```
 
 ***
 END
