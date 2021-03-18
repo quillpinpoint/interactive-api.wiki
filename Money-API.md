@@ -31,7 +31,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 
 ![money-bills](https://user-images.githubusercontent.com/1309162/111624151-39ae9200-87e3-11eb-888b-afc739cebcfc.png)
 
-## `POST /api/{tenant-uri}/money/bills/` endpoint & parameters
+## `POST /api/{tenant-uri}/money/bills/`
 
 | Name  | Type  | Description | 
 | ----- | ----- | ----------- |
