@@ -138,7 +138,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
 | paymentMethod | str(6) | **Required.** The Id of the Payment Method. Lookup value: Payment Method Id |
-| account | str | displayCode of the Case (aka Matter) |
+| account | str | **Required.** displayCode of the Case (aka Matter) |
 | bank | lookup str |  **Required.**  The Id of the Bank. Lookup value: Bank Account Id |
 | amount | decimal | the amount of the payment |
 | date |  dateTime | **Required.** Date transaction occurred |
