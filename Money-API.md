@@ -186,7 +186,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | - nominalBranch | int | The Id of the Nominal Branch. If nominalBranch and nominalCode are provided, an "account type" of "Nominal" is assumed |
 | - nominalCode | str | The Id of the Nominal. If nominalCode and nominalBranch are provided, an "account type" of "Nominal" is assumed |
 | bank | lookup str |  **Required.**  The Id of the Bank. Lookup value: Bank Account Id |
-| amount | decimal | amount of transaction |
+| amount | decimal | **Required.** amount of transaction |
 | date |  dateTime | **Required.** Date transaction occurred |
 | receivedFrom | str | **Required.** full name of the payer - the entity that is paying |
 | reference | str(8) | **Required.** Transaction reference |
