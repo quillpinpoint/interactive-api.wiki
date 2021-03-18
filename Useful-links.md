@@ -2,7 +2,7 @@
 
 You can use these links to quickly navigate your users back to the Quill Interactive Cloud App
 
-> Users must be authenticated for best results. In practice, this means keeping the Quill Interactive tab open in their browser
+> Users must be authenticated in Quill for best results e.g. keep the Quill Interactive App open in the browser after login
 
 
 | Description | URL |
