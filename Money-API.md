@@ -140,7 +140,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | paymentMethod | str(6) | **Required.** The Id of the Payment Method. Lookup value: Payment Method Id |
 | account | str | **Required.** displayCode of the Case (aka Matter) |
 | bank | lookup str |  **Required.**  The Id of the Bank. Lookup value: Bank Account Id |
-| amount | decimal | the amount of the payment |
+| amount | decimal | **Required.** the amount of the payment |
 | date |  dateTime | **Required.** Date transaction occurred |
 | reference | str(8) | **Required.** Transaction reference |
 | payee | str(100) | **Required.** full name of the payee - the entity that will receive the money |
@@ -226,9 +226,9 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
 | paymentMethod | str(6) | **Required.** The Id of the Payment Method. Lookup value: Payment Method Id |
-| account | str | displayCode of the Case (aka Matter) |
+| account | str | **Required.** displayCode of the Case (aka Matter) |
 | bank | lookup str |  **Required.**  The Id of the Bank. Lookup value: Bank Account Id |
-| amount | decimal | amount of transaction |
+| amount | decimal | **Required.** amount of transaction |
 | date |  dateTime | **Required.** Date transaction occurred |
 | receivedFrom | str | **Required.** full name of the payer - the entity that is paying |
 | reference | str(8) | **Required.** Transaction reference |
