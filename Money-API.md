@@ -1,6 +1,6 @@
 Use the Money API to create bills, office debits & credits, and client debits & credits in Quill Interactive
 
-# Money API (Bills & Disbursements)
+# Money API
 
 The Money API provides integrators with the following features:
 
