@@ -15,7 +15,7 @@ Only POST methods are supported i.e. you can only create new items. You cannot u
 
 # Create Bills
 
-The Create Bill endpoint allows integrators to mimic the same functionality as the Bill Echit in Interactive.
+The `/Bills` endpoint allows integrators to mimic the same functionality as the Bill Echit in Interactive.
 
 Supported areas of the Bill are:
 * Profit Costs - with Fees received
@@ -57,7 +57,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 # Create Office Debits 
 e.g. pay a disbursement/expense out of the office ledger; or pay a supplier; or pay out of a nominal ledger (such as rent)
 
-The Create Office Debit endpoint allows integrators to mimic the same functionality as the Office Debit Echit in Interactive.
+The `/Office/Debits` endpoint allows integrators to mimic the same functionality as the Office Debit Echit in Interactive.
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
@@ -122,7 +122,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 # Create Client Debits 
 e.g. pay out funds from the client ledger account
 
-The Create Client Debit endpoint allows integrators to mimic the Client Debit Echit in Interactive.
+The `/Client/Debits` endpoint allows integrators to mimic the Client Debit Echit in Interactive.
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
@@ -170,7 +170,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 # Create Office Credits 
 e.g. funds received from the client to pay a bill
 
-The Create Office Credits endpoint allows integrators to mimic the same functionality as the Office Credit Echit in Interactive.
+The `/Office/Credits` endpoint allows integrators to mimic the same functionality as the Office Credit Echit in Interactive.
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
@@ -215,7 +215,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 # Create Client Credits 
 e.g. mortgage lender funds received to client
 
-The Create Client Credits endpoint allows integrators to mimic the same functionality as the Client Credit Echit in Interactive.
+The `/Client/Credits` endpoint allows integrators to mimic the same functionality as the Client Credit Echit in Interactive.
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
