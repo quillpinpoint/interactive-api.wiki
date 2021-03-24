@@ -137,7 +137,7 @@ Postman handles much of the complexity around this authorization flow for you, s
 
 Authorisation Code versus Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
 
-A c# Implicit Flow [example can be found here](https://github.com/IdentityServer/IdentityServer3.Samples/tree/master/source/Clients/WpfClient) & once you've cloned that Github project, open up the Clients solution and then the WPF WebView Sample project which is an "Implicit Flow" example.
+A c# Implicit Flow [example can be found here](https://github.com/quillpinpoint/IdentityServer3.Samples) & once you've cloned that Github project, open up the Clients solution and then the WPF WebView Sample project which is an "Implicit Flow" example.
 
 Further Authorization Code Flow info here: [https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type](https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type)
 
