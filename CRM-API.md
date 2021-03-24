@@ -393,6 +393,21 @@ This endpoint allows integrators to get a list of Cases created since a given da
 
 ## `GET /Cases/Changed/?since={when}` endpoint & parameters
 
+> NOTE: Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
+
+```json
+{
+    "Results": [...],
+    "_links": {
+        "next": {
+            "href": "https://api.{quill-domain}/quillapi5/cases-changed/?since={timestamp}&page=2",
+            "templated": false
+        }
+    }
+}
+
+```
+
 *** 
 
 # Lookups
