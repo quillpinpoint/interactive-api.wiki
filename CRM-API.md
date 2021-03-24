@@ -381,23 +381,24 @@ Status: 400 (Bad Request) if any of the following occur:
 * The total amount provided is 0
 Status: 500 Fail
 
-# List Clients created since date/time
+# List Clients or Cases created since datetime
 
-This endpoint allows integrators to get a list of Clients created since a given date & is typically used by integrators who need to synchronise clients/cases created within Quill with another system
+These two endpoints allows integrators to get a list of Clients or Cases created since a given datetime & are typically used by integrators who need to synchronise clients/cases created within Quill with another system
 
-## `GET /Clients/Changed/?since={when}` endpoint & parameters
+`GET /Clients/Changed/?since={datetime}`
 
-# List Cases created since date/time
+`GET /Cases/Changed/?since={datetime}`
 
-This endpoint allows integrators to get a list of Cases created since a given date & is typically used by integrators who need to synchronise clients/cases created within Quill with another system
+Where datetime is in the format `yyyy-MM-ddThh:mm:ssZ`
+### Example request 
+```https://api.{quill-domain}/quillapi5/cases-changed?since=2021-01-25T00:00:00Z```
 
-## `GET /Cases/Changed/?since={when}` endpoint & parameters
-
-> NOTE: Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
+### Example response
+Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
 
 ```json
 {
-    "Results": [...],
+    "Results": [ ],
     "_links": {
         "next": {
             "href": "https://api.{quill-domain}/quillapi5/cases-changed/?since={timestamp}&page=2",
@@ -405,7 +406,6 @@ This endpoint allows integrators to get a list of Cases created since a given da
         }
     }
 }
-
 ```
 
 *** 
