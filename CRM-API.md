@@ -391,20 +391,31 @@ These two endpoints allows integrators to get a list of Clients or Cases created
 
 Where datetime is in the format `yyyy-MM-ddThh:mm:ssZ`
 ### Example request 
-```https://api.{quill-domain}/quillapi5/cases-changed?since=2021-01-25T00:00:00Z```
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/cases-changed
 
 ### Example response
 Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
 
 ```json
 {
-    "Results": [ ],
+  "Results": [ 
+    {
+     "Id": "2021-03-24_GRW2-E22Q-8S21",
+     "Action": "created",
+     "Code": "ABC0012",
+     "Description": "Case description",
+     "ClientCode": "ABC001",
+     "CaseType": { "Code": "12", "Description": "Residential Purchase" },
+     "FeeEarner": { "Code": "34", "Description": "Smith John Mr" },
+     "Partner": { "Code": "56", "Description": "Jones Jane Mrs" },
+     "Created": "2021-03-24T00:00:00",
+     "Opened": "2021-03-23T00:00:00"
+    } 
+  ],
     "_links": {
-        "next": {
-            "href": "https://api.{quill-domain}/quillapi5/cases-changed/?since={timestamp}&page=2",
-            "templated": false
-        }
+        "next": { "href": "https://api.{quill-domain}/quillapi5/cases-changed/?since={timestamp}&page=2", "templated": false }
     }
+  }
 }
 ```
 
