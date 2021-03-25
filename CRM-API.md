@@ -239,16 +239,7 @@ The `/Cases` endpoint allows integrators to mimic the same functionality as the 
 
 # Example
 
-```bash
-curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/cases' \
---header 'clientId: {your-tenant-id-here}' \
---header 'Accept: application/Json' \
---header 'Authorization: Bearer {your-token}' \
---header 'Content-Type: application/json' \
---data-raw '{
-TODO
-}'
-```
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-case.sh
 
 ## Response
 
@@ -275,18 +266,7 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 
 ## Example
 
-Assuming Case.Code is known:
-
-```bash
-curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/archive \
---header 'clientId: {your-tenant-id-here}' \
---header 'Accept: application/Json' \
---header 'Authorization: Bearer {your-token}' \
---header 'Content-Type: application/json' \
---data-raw '{
-TODO
-}'
-```
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/archive-case.sh
 
 ## Response
 
@@ -323,16 +303,7 @@ Lookup dependencies
 
 Assuming Case.Code is known:
 
-```bash
-curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/timerecording \
---header 'clientId: {your-tenant-id-here}' \
---header 'Accept: application/Json' \
---header 'Authorization: Bearer {your-token}' \
---header 'Content-Type: application/json' \
---data-raw '{
-TODO
-}'
-```
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-time.sh
 
 # TODO:
 * GET /WorkTypeCacheItems?islegalAid={true/false}&FE={fecode}&rateschemecode={rateschemecode}
