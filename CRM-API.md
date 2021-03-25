@@ -131,6 +131,7 @@ curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/clients' \
 ```
 
 # Example B: as above, but also adds a new Case in same request
+Taken from: https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-client-and-case.sh
 
 ```bash
 curl --location --request POST 'https://api.ourdomain.com/quillapi5/clients' \
