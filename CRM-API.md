@@ -93,7 +93,7 @@ This screenshot shows some of the fields expected by the API (see the “Paramet
 | Phone | str (15) | **Required.** |
 
 # Example A - create a new “Individual” client
-__TIP: "ClientId” header = TenantId__
+Taken from: https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-client.sh
 
 ```bash
 curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/clients' \
