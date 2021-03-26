@@ -367,12 +367,12 @@ Examples:
 * `https://api.{quill-domain}/quillapi5/clients?code=SMI001&fetchChildCollections=false`
 
 
-# GET Cases (with additional search features)
+# GET /Cases (with additional search features)
 ### GET /Cases/{code}  or   /Cases?code={code}
 
 GET examples:
 * `https://api.{quill-domain}/quillapi5/Cases/SMI0011`
-* `https://api.{quill-domain}/quillapi5/Cases?code=SMI001`
+* `https://api.{quill-domain}/quillapi5/Cases?code=SMI0011`
 * `https://api.{quill-domain}/quillapi5/Cases/VendorCode/{vendorCode}`
 
 > "vendorCode" is your own unique case code that you provided when creating the Case
@@ -380,7 +380,7 @@ GET examples:
 Search example:
 * `https://api.{quill-domain}/quillapi5/Cases/StartingWith/{description}`
 
-### 
+### Case object returned
 
 | Name  | Type  | Description |
 | ----- | ----- | ----------- |
