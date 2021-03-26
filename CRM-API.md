@@ -316,43 +316,6 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api
 * Status: 200 = Success
 * Status: 500 = Fail
 
-
-# Case Search
-
-Allows integrators to search for existing Cases
-
-## Endpoints & parameters
-### GET /Cases/{code}
-
-`https://api.{{domain}}/quillapi5/cases?code=CRU0011`
-
-### GET /Cases/StartingWith/{description}
-### GET /Cases/VendorCode/{vendorCode}
-
-| Name  | Type  | Description |
-| ----- | ----- | ----------- |
-| OrqaId | str (25) | A newer internal case Id that we use at Quill |
-| Code | str(12) | The traditional Quill case code as seen and used by the end user |
-| VendorCode | str(25) | The equivalent case code from your system, that you sent when creating the case |
-| Description | str (50) | |
-| Client | obj | An object containing client information |
-| DateOpened | Date | |
-| Branch | Lookup |  |
-| FeeEarner | Lookup |  |
-| Partner | Lookup |  |
-| CaseType | Lookup |  |
-| IsLegalAid | bool |  |
-| IsArchived | bool |  |
-| DateClosed | Date | |
-| etc.| | |
-
-## Response 
-Status: 201 (Created) if successful
-Status: 400 (Bad Request) if any of the following occur:
-* The displayCode provided is not found within the system
-* The total amount provided is 0
-Status: 500 Fail
-
 # List Clients or Cases created since datetime
 
 These two endpoints allows integrators to get a list of Clients or Cases created since a given datetime & are typically used by integrators who need to synchronise clients/cases created within Quill with another system
@@ -391,9 +354,62 @@ Results for `/cases/changed` and `/clients/changed` are paged and so include a _
 }
 ```
 
+***
+
+# GET /Clients
+### GET /Clients/{code}?fetchChildCollections=false
+
+> QUIRK ALERT: You must specify the "fetchChildCollections" parameter in the GET /Client request, even if its false. Otherwise, the endpoint attempts to return ALL Clients!
+
+Examples:
+* `https://api.{quill-domain}/quillapi5/clients/SMI001?fetchChildCollections=false`
+* `https://api.{quill-domain}/quillapi5/clients/SMI001?fetchChildCollections=true`
+* `https://api.{quill-domain}/quillapi5/clients?code=SMI001&fetchChildCollections=false`
+
+
+# GET Cases (with additional search features)
+### GET /Cases/{code}  or   /Cases?code={code}
+
+GET examples:
+* `https://api.{quill-domain}/quillapi5/Cases/SMI0011`
+* `https://api.{quill-domain}/quillapi5/Cases?code=SMI001`
+* `https://api.{quill-domain}/quillapi5/Cases/VendorCode/{vendorCode}`
+
+> "vendorCode" is your own unique case code that you provided when creating the Case
+
+Search example:
+* `https://api.{quill-domain}/quillapi5/Cases/StartingWith/{description}`
+
+### 
+
+| Name  | Type  | Description |
+| ----- | ----- | ----------- |
+| OrqaId | str (25) | A newer internal case Id that we use at Quill |
+| Code | str(12) | The traditional Quill case code as seen and used by the end user |
+| VendorCode | str(25) | The equivalent case code from your system, that you sent when creating the case |
+| Description | str (50) | |
+| Client | obj | An object containing client information |
+| DateOpened | Date | |
+| Branch | Lookup |  |
+| FeeEarner | Lookup |  |
+| Partner | Lookup |  |
+| CaseType | Lookup |  |
+| IsLegalAid | bool |  |
+| IsArchived | bool |  |
+| DateClosed | Date | |
+| etc.| | |
+
+## Response 
+Status: 201 (Created) if successful
+Status: 400 (Bad Request) if any of the following occur:
+* The displayCode provided is not found within the system
+* The total amount provided is 0
+Status: 500 Fail
+
+
 *** 
 
-# Lookups
+# Lookup tables
 GET /Branches
 GET /Countries
 GET /CaseTypes
