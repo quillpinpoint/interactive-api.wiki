@@ -102,7 +102,7 @@ curl --location --request POST 'https://api.ourdomain.co.uk/quillapi5/clients' \
  --header 'Authorization: Bearer {your-token}' \
  --header 'Content-Type: application/json' \
  --data-raw '{
-    "Description": "Bloggs Joe Mr",
+    "Description": "Bloggs Joe Mr",  #recommended format: "{lastname} {firstname} {title}" 
     "_contacts": [
         {
             "LastName": "Bloggs",
