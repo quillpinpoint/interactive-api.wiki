@@ -410,13 +410,13 @@ Status: 500 Fail
 *** 
 
 # Lookup tables
-GET /Branches
-GET /Countries
-GET /CaseTypes
-GET /FeeEarners
-GET /Nationalities
-GET /Partners
-GET /Sources
+* GET /Branches
+* GET /Countries
+* GET /CaseTypes
+* GET /FeeEarners
+* GET /Nationalities
+* GET /Partners
+* GET /Sources
 
 ## Example
 
