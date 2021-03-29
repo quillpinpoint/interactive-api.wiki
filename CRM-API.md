@@ -364,15 +364,16 @@ Results for `/cases/changed` and `/clients/changed` are paged and so include a _
 Examples:
 * `https://api.{quill-domain}/quillapi5/clients/SMI001?fetchChildCollections=false`
 * `https://api.{quill-domain}/quillapi5/clients/SMI001?fetchChildCollections=true`
-* Or alt syntax: `https://api.{quill-domain}/quillapi5/clients?code=SMI001&fetchChildCollections=false|true`
+* Alt syntax: `https://api.{quill-domain}/quillapi5/clients?code=SMI001&fetchChildCollections=false|true`
 
 
 # GET /Cases (with additional search features)
-### GET /Cases/{code}   or   /Cases?code={code}   or   /Cases/VendorCode/{vendorCode}
+### GET /Cases/{code}   or   /Cases/VendorCode/{vendorCode}
 
-GET examples:
-* `https://api.{quill-domain}/quillapi5/Cases/SMI0011` or alt syntax: `https://api.{quill-domain}/quillapi5/Cases?code=SMI0011`
+Examples:
+* `https://api.{quill-domain}/quillapi5/Cases/SMI0011` 
 * `https://api.{quill-domain}/quillapi5/Cases/VendorCode/{vendorCode}`
+* Alt syntax: `https://api.{quill-domain}/quillapi5/Cases?code=SMI0011`
 
 > "vendorCode" is your own unique case code that you provided when creating the Case
 
