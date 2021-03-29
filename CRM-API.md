@@ -359,7 +359,7 @@ Results for `/cases/changed` and `/clients/changed` are paged and so include a _
 # GET /Clients
 ### GET /Clients/{code}?fetchChildCollections=false
 
-> QUIRK ALERT: You must specify the "fetchChildCollections" parameter in the GET /Client request, even if its false. Otherwise, the endpoint attempts to return ALL Clients!
+> QUIRK ALERT: You must specify the "fetchChildCollections" parameter in the GET /Client request, even if its false
 
 Examples:
 * `https://api.{quill-domain}/quillapi5/clients/SMI001?fetchChildCollections=false`
