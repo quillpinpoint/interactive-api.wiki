@@ -326,7 +326,7 @@ These two endpoints allows integrators to get a list of Clients or Cases created
 
 Where {datetime} is in the format `yyyy-MM-ddThh:mm:ssZ` or `yyyy-MM-ddThh:mm:ss+1:00`
 
-> QUIRK ALERT: these created datetimes are *not* UTC, they follow the UK's daylight saving (BST) zone changes. So if you need to sync down to the hour/minute level, you will need to ensure you send the correct offset. AND the offset should be urlencoded, so `+` becomes `%2B`
+> QUIRK ALERT: these created datetimes are *not* UTC, they follow the UK's daylight saving (BST) zone changes. So if you need to sync down to the hour/minute level, you will need to ensure you send the correct offset. **AND the offset must be urlencoded** for example `+` becomes `%2B` like this: `yyyy-MM-ddThh:mm:ss%2B1:00`
 
 
 ### Example request 
