@@ -330,7 +330,7 @@ Where {datetime} is in the format `yyyy-MM-ddThh:mm:ssZ` or `yyyy-MM-ddThh:mm:ss
 
 
 ### Example request
-https://github.com/quillpinpoint/interactive-api/blob/6089ffbe73cad4bddf8e432026abdd0b19952abe/curl-examples/crm-api/cases-changed.sh
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/cases-changed.sh
 
 ### Example response
 Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
