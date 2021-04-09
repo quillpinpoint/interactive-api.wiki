@@ -329,8 +329,8 @@ Where {datetime} is in the format `yyyy-MM-ddThh:mm:ssZ` or `yyyy-MM-ddThh:mm:ss
 > QUIRK ALERT: these created datetimes are *not* UTC, they follow the UK's daylight saving (BST) zone changes. So if you need to sync down to the hour/minute level, you will need to ensure you send the correct offset. **AND the offset must be urlencoded** for example `+` becomes `%2B` like this: `yyyy-MM-ddThh:mm:ss%2B1:00`
 
 
-### Example request 
-curl-examples/crm-api/cases-changed.sh
+### Example request
+https://github.com/quillpinpoint/interactive-api/blob/6089ffbe73cad4bddf8e432026abdd0b19952abe/curl-examples/crm-api/cases-changed.sh
 
 ### Example response
 Results for `/cases/changed` and `/clients/changed` are paged and so include a _links object providing links to next/prev pages, for example:
