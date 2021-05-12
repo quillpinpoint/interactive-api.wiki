@@ -301,7 +301,7 @@ Lookup dependencies
 
 ## Example
 
-Assuming Case.Code is known:
+Assuming OrqaCaseId is known:
 
 https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-time.sh
 
