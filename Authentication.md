@@ -53,7 +53,7 @@ Authorization Code Flow is not suitable for native applications, i.e. windows ap
 
 ## Implicit Flow (for native Apps)
 
-This flow is simpler to implement than the one above but is suited to **native apps** only e.g. a **Desktop or Mobile Application** because a client_secret does not need to be stored.
+This flow is simpler to implement than the one above but is suited to **native apps** only e.g. a **Desktop or Native Mobile Application** because a client_secret does not need to be stored.
 
 The payback is that the token lifetime is shorter (approx 18 hours) after which it must be renewed. In real life, this simply equates the user logging in once per day, which in our experience is totally  acceptable.
 
