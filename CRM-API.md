@@ -437,11 +437,11 @@ curl --location --request GET 'https://api.ourdomain.co.uk/quillapi5/feeearners'
 
 The CRM API also allows updating of existing Client & Cases to some extent, by issuing PUT requests with valid Id’s.
 
-This would allow, for example, changing a client name, changing a case description, adding new cases to existing clients, adding new contacts to existing clients, etc.
+This would allow, for example, changing a client name or changing a case description. 
 
-Rather than attempt to document all these various scenarios here, please let us know what you’re looking for and we can provide specific examples for you. 
+Attempting to synchronise updates/puts between disparate systems can be a big challenge and, in our experience, its better to be pragmatic and limit the scope to inserts only if possible. So, rather than attempt to document all these various PUT scenarios here, please let us know what you’re looking for and we can provide specific examples for you.
 
-Some functions, like TimeRecording and Archiving, are POST only.
+Some functions, like TimeRecording and Archiving, are simply POST only.
 
 
 ***
