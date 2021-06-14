@@ -382,9 +382,13 @@ Examples:
 * Alt syntax: `https://api.{quill-domain}/quillapi5/Cases?code=SMI0011`
 
 > "vendorCode" is your own unique case code that you provided when creating the Case
+> Also, when carrying out a data transfer from a previous system to Quill, we populate "vendorCode" with the unique case id from previous system
 
-Search example:
-* `https://api.{quill-domain}/quillapi5/Cases/StartingWith/{description}`
+Search examples:
+
+* Search for cases where the clientName containing searchStr `https://api.{quill.domain}/quillapi5/cases?clientdescription={searchStr}` 
+* Search for cases where the matter description starts with searchStr `https://api.{quill-domain}/quillapi5/cases/startingWith/{searchStr}` 
+
 
 ### Case object returned
 
