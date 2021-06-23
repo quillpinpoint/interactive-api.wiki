@@ -4,7 +4,7 @@ Use the CRM API to get, search, create & update clients, cases, & contacts in Qu
 
 The CRM API provides integrators with the following Client and Case features:
 
-* Search for Clients &/or Cases in Quill
+* Search for Clients &/or Cases that already exist in Quill
 * Create a new Client (with associated client contacts e.g. Mr & Mrs Smith)
 * Create a new Case for an existing Client (or combine with create Client request above)
 * Record time
