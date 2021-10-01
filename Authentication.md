@@ -118,18 +118,27 @@ So, given your TenantId, you can extract the "UriName" from that json document a
 
 **Authorization Code Flow** example using [Postman v9.0.5 or above](https://www.postman.com/downloads/)
 
-Postman handles much of the complexity around this authorization flow for you, so its a good way to get started quickly. Edit your collection, head to the Authorization tab, choose the OAuth 2.0 type, and complete the form like this:
+Postman handles much of the complexity around this authorization flow for you, so its a good way to get started quickly. 
+
+Edit your collection, head to the Authorization tab, select:
+* Type: OAuth 2.0 
+* Add auth data to: Request headers
+
+Then complete the Configure New Token form like this:
 
 | key | value |
 | --- | --- |
+| Token Name | quill |
 | Grant type    | Authorization Code |
+| Callback URL  | https://oauth.pstmn.io/v1/callback |
+|               | Check "Authorize using browser" |
 | Auth URL      | https://auth.{quill-domain}/core/connect/authorize |
-| Access URL    | https://auth.{quill-domain}/core/connect/token |
+| Access Token URL | https://auth.{quill-domain}/core/connect/token |
 | Client Id     | {your-application-client-id} |
 | Client Secret | {your-application-client-secret} |
 | Scope         | openid crmwebservice interactivewebservice |
 | State         | Can be ignored for testing, but is recommended for Production |
-| Client Auth   | send as basic auth header |
+| Client Authentication   | Send as Basic Auth header |
 
 Further Postman Authorization guidance [here](https://learning.postman.com/docs/sending-requests/authorization/)
 
