@@ -116,7 +116,7 @@ So, given your TenantId, you can extract the "UriName" from that json document a
 
 # Appendix 1: Quick Start with Postman
 
-How to get a *Authorization Code Flow* token using [Postman](https://www.postman.com/downloads/)
+**Authorization Code Flow** example using [Postman](https://www.postman.com/downloads/)
 
 Postman handles much of the complexity around this authorization flow for you, so its a good way to get started quickly. Edit your collection, head to the Authorization tab, choose the OAuth 2.0 type, and complete the form like this:
 
