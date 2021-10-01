@@ -139,6 +139,8 @@ Authorisation Code versus Implicit Flow [https://www.scottbrady91.com/OpenID-Con
 
 A c# Implicit Flow [example can be found here](https://github.com/quillpinpoint/IdentityServer3.Samples) & once you've cloned that Github project, open up the Clients solution and then the WPF WebView Sample project which is an "Implicit Flow" example.
 
+Postman Authorization Guide: [https://learning.postman.com/docs/sending-requests/authorization] (https://learning.postman.com/docs/sending-requests/authorization/)
+
 Further Authorization Code Flow info here: [https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type](https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type)
 
 Regarding "State" & “N.Once” values:
