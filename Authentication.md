@@ -114,9 +114,9 @@ This returns a json file containing the Tenant(s) - usually one - that the user 
 
 So, given your TenantId, you can extract the "UriName" from that json document and use it to construct a valid URL e.g. https://i3.{quill-domain}/api/abc-law-ltd/Money/TaxRates/
 
-# Appendix 1: Quick Start with Postman
+# Appendix 1: Quick Start with Postman 
 
-**Authorization Code Flow** example using [Postman](https://www.postman.com/downloads/)
+**Authorization Code Flow** example using [Postman v9.0.5 or above](https://www.postman.com/downloads/)
 
 Postman handles much of the complexity around this authorization flow for you, so its a good way to get started quickly. Edit your collection, head to the Authorization tab, choose the OAuth 2.0 type, and complete the form like this:
 
@@ -131,9 +131,7 @@ Postman handles much of the complexity around this authorization flow for you, s
 | State         | Can be ignored for testing, but is recommended for Production |
 | Client Auth   | send as basic auth header |
 
-*Also, select "Request Headers" from the Add auth data drop down list*
-
-[Postman authorization help guide here](https://learning.postman.com/docs/sending-requests/authorization/)
+[Postman Authorization guidance here](https://learning.postman.com/docs/sending-requests/authorization/)
 
 # Appendix 2: Further reading
 
