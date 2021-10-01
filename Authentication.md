@@ -131,7 +131,7 @@ Postman handles much of the complexity around this authorization flow for you, s
 | State         | Can be ignored for testing, but is recommended for Production |
 | Client Auth   | send as basic auth header |
 
-[Postman Authorization guidance here](https://learning.postman.com/docs/sending-requests/authorization/)
+Further Postman Authorization guidance [here](https://learning.postman.com/docs/sending-requests/authorization/)
 
 # Appendix 2: Further reading
 
