@@ -116,9 +116,9 @@ So, given your TenantId, you can extract the "UriName" from that json document a
 
 # Appendix 1: Quick Start with Postman
 
-In this example we use Postman to get a token (via Authorization Code Flow)
+How to get a *Authorization Code Flow* token using [Postman](https://www.postman.com/downloads/)
 
-Postman handles much of the complexity around this authorization flow for you, so is a good way to get started quickly. Edit your collection, head to the Authorization tab, choose the OAuth 2.0 type, and complete the form like this:
+Postman handles much of the complexity around this authorization flow for you, so its a good way to get started quickly. Edit your collection, head to the Authorization tab, choose the OAuth 2.0 type, and complete the form like this:
 
 | key | value |
 | --- | --- |
@@ -133,13 +133,13 @@ Postman handles much of the complexity around this authorization flow for you, s
 
 *Also, select "Request Headers" from the Add auth data drop down list*
 
+[Postman authorization help guide here](https://learning.postman.com/docs/sending-requests/authorization/)
+
 # Appendix 2: Further reading
 
 Authorisation Code v Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
 
 A c# Implicit Flow [example can be found here](https://github.com/quillpinpoint/IdentityServer3.Samples) & once you've cloned that Github project, open up the Clients solution and then the WPF WebView Sample project which is an "Implicit Flow" example.
-
-Postman Authorization Guide: [https://learning.postman.com/docs/sending-requests/authorization](https://learning.postman.com/docs/sending-requests/authorization/)
 
 PHP Client Libraries: [https://oauth.net/code/php/](https://oauth.net/code/php/)
 
