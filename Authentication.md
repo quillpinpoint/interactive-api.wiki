@@ -135,11 +135,13 @@ Postman handles much of the complexity around this authorization flow for you, s
 
 # Appendix 2: Further reading
 
-Authorisation Code versus Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
+Authorisation Code v Implicit Flow [https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows](https://www.scottbrady91.com/OpenID-Connect/OpenID-Connect-Flows)
 
 A c# Implicit Flow [example can be found here](https://github.com/quillpinpoint/IdentityServer3.Samples) & once you've cloned that Github project, open up the Clients solution and then the WPF WebView Sample project which is an "Implicit Flow" example.
 
 Postman Authorization Guide: [https://learning.postman.com/docs/sending-requests/authorization] (https://learning.postman.com/docs/sending-requests/authorization/)
+
+PHP Client Libraries: [https://oauth.net/code/php/] (https://oauth.net/code/php/)
 
 Further Authorization Code Flow info here: [https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type](https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type)
 
@@ -147,6 +149,5 @@ Regarding "State" & “N.Once” values:
 
 [https://stackoverflow.com/questions/46844285/difference-between-oauth-2-0-state-and-openid-nonce-parameter-why-state-cou/46859861#46859861](https://stackoverflow.com/questions/46844285/difference-between-oauth-2-0-state-and-openid-nonce-parameter-why-state-cou/46859861#46859861)
 [https://auth0.com/docs/protocols/state-parameters](https://auth0.com/docs/protocols/state-parameters)
-
 
 Further reading on OAUTH2 can be found here: [https://swagger.io/docs/specification/authentication/oauth2/](https://swagger.io/docs/specification/authentication/oauth2/)
