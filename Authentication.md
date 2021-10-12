@@ -23,13 +23,15 @@ As alluded to above, at Quill, we use the term "Tenant" to refer to our clients.
 
 > PLEASE NOTE: For legacy reasons, the TenantId is sent in a header called "ClientId" which should not be confused with your Application’s “client_id” which identifies your app and is required to get a bearer token.
 
-# Getting a bearer token 
+# Getting a bearer token
 
 Quill’s authentication model is an implementation of OpenID Connect (based on OAuth 2.0) & there are many third party frameworks/libraries available for popular programming environments. We strongly **recommend you use a mature and well tested library for your platform** rather than hand crafting your own OAUTH solution.
 
 We offer two "flow" options for obtaining bearer tokens: “Authorization Code Flow” or “Implicit Flow”. Only you can decide which one is appropriate based on the architecture of your Application. Once you have decided which flow meets your needs, please complete our form so we can [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
-> USER INTERACTION: User action **IS** required to get a token. Quill will pop up a login form requesting username & password before it can issue a token. A common question we are asked is: "can I get a token without user interaction". The answer is simply "NO"! However, if you are using Authorization Code Flow, you can limit the number of user interactions (to say once per quarter) by implementing "refresh tokens".
+# User Interaction
+
+A common question we are asked is: "can I get a token without user interaction". The answer is simply "NO" you can't! User interaction **is required** to get a token. Our Auth service will pop up a login form requesting a valid username & password before it will issue a token. However, if you are using Authorization Code Flow, you can limit the number of user interactions (to say once per quarter) if you auth library supports "refresh tokens".
 
 ## Authorization Code Flow (for server side Web Apps)
 
