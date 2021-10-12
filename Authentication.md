@@ -29,7 +29,7 @@ Quill’s authentication model is an implementation of OpenID Connect (based on 
 
 We offer two "flow" options for obtaining bearer tokens: “Authorization Code Flow” or “Implicit Flow”. Only you can decide which one is appropriate based on the architecture of your Application. Once you have decided which flow meets your needs, please complete our form so we can [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
-# User Interaction
+## User Interaction
 
 A common question we are asked is: "can I get a token without user interaction". The answer is simply "NO" you can't! User interaction **is required** to get a token. Our Auth service will pop up a login form requesting a valid username & password before it will issue a token. However, if you are using Authorization Code Flow, you can limit the number of user interactions (to say once per quarter) if you auth library supports "refresh tokens".
 
