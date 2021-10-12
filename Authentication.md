@@ -17,7 +17,7 @@ curl --location --request GET 'https://api.{quill-domain}/quillapi5/feeearners' 
  --header 'Authorization: Bearer {token}'
 ```
 
-# Terminology & Quirks
+## Terminology & Quirks
 
 As alluded to above, at Quill, we use the term "Tenant" to refer to our clients. We generate unique TenantId’s for each Law Firm. We will provide you with our mutual client’s TenantId, which you must include in CRM API requests as per the example above.
 
