@@ -161,6 +161,6 @@ Regarding "State" & “N.Once” values:
 
 Further reading on OAUTH2 can be found here: [https://swagger.io/docs/specification/authentication/oauth2/](https://swagger.io/docs/specification/authentication/oauth2/)
 
-Refresh Tokens are supported with our Authorization Flow. Refreshing tokens is a fairly involved process and we don't provide specific examples. We strongly **recommend you use a mature and well tested library for your platform**. But these pages may help with your research:
+Refresh Tokens are supported with our Authorization Flow. Refreshing tokens is a fairly involved process and we don't provide specific examples. We strongly **recommend you use a mature and well tested library for your platform** which is likely to support refresh tokens out of the box. But these pages may help you get started with your research:
 https://developer.okta.com/docs/guides/refresh-tokens/get-refresh-token/
 https://www.oauth.com/oauth2-servers/making-authenticated-requests/refreshing-an-access-token/#:~:text=To%20use%20the%20refresh%20token,well%20as%20the%20client%20credentials.
