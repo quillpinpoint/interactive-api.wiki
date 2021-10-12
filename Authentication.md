@@ -25,7 +25,7 @@ As alluded to above, at Quill, we use the term "Tenant" to refer to our clients.
 
 # Getting a bearer token
 
-Quill’s authentication model is an implementation of OpenID Connect (based on OAuth 2.0) & there are many third party frameworks/libraries available for popular programming environments. We strongly **recommend you use a mature and well tested library for your platform** rather than hand crafting your own OAUTH solution.
+Quill’s authentication model is an implementation of OpenID Connect (based on OAuth 2.0) & there are many third party frameworks/libraries available for popular programming environments. We strongly **recommend you use a mature and well tested library for your platform** rather than hand crafting your own "OAUTH client".
 
 We offer two "flow" options for obtaining bearer tokens: “Authorization Code Flow” or “Implicit Flow”. Only you can decide which one is appropriate based on the architecture of your Application. Once you have decided which flow meets your needs, please complete our form so we can [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
