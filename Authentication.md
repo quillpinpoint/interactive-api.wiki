@@ -31,7 +31,7 @@ We offer two "flow" options for obtaining bearer tokens: “Authorization Code F
 
 ## User Interaction
 
-A common question we are asked is: "can I get a token without user interaction". The answer is simply "NO" you can't! User interaction **is required** to get a token. Our Auth service will pop up a login form requesting a valid username & password before it will issue a token. However, if you are using Authorization Code Flow, you can limit the number of user interactions (to say once per quarter) if you auth library supports "refresh tokens".
+A common question we are asked is: "can I get a token without user interaction". The answer is simply "NO" you can't! User interaction **is required** to get a token. Our Auth service will pop up a login form requesting a valid username & password before it will issue a token. However, if you are using Authorization Code Flow, you can limit the number of user interactions (to say once per quarter) if your oauth library supports "refresh tokens".
 
 ## Authorization Code Flow (for server side Web Apps)
 
