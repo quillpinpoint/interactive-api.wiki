@@ -158,3 +158,6 @@ Regarding "State" & “N.Once” values:
 [https://auth0.com/docs/protocols/state-parameters](https://auth0.com/docs/protocols/state-parameters)
 
 Further reading on OAUTH2 can be found here: [https://swagger.io/docs/specification/authentication/oauth2/](https://swagger.io/docs/specification/authentication/oauth2/)
+
+Refresh Tokens are supported with our Authorization Flow. I don't have any examples, but this page may help you get started:
+https://developer.okta.com/docs/guides/refresh-tokens/get-refresh-token/
