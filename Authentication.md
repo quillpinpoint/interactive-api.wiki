@@ -136,7 +136,7 @@ Then complete the Configure New Token form like this:
 | --- | --- |
 | Token Name | quill |
 | Grant type    | Authorization Code |
-| Callback URL  | https://oauth.pstmn.io/v1/callback |
+| Callback URL  | https://app.getpostman.com/oauth2/callback |
 |               | Check "Authorize using browser" |
 | Auth URL      | https://auth.{quill-domain}/core/connect/authorize |
 | Access Token URL | https://auth.{quill-domain}/core/connect/token |
