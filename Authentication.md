@@ -120,7 +120,7 @@ So, given your TenantId, you can extract the "UriName" from that json document a
 
 # Appendix 1: Quick Start with Postman 
 
-Works with **Authorization Code Flow** ONLY with [Postman v9.0.5 or above](https://www.postman.com/downloads/)
+Works with **Authorization Code Flow** ONLY with [Postman v9.1.3 or above](https://www.postman.com/downloads/)
 
 > Does NOT work with Implicit flow
 
