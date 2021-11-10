@@ -144,7 +144,7 @@ Then complete the "Configure New Token" form like this:
 | State         | Can be ignored for testing, but is recommended for Production |
 | Client Authentication   | Send as Basic Auth header |
 
-When you hit "Get New Access Token", it will pop up a Quill Interactive form asking for your username & password, which should be a valid Quill Interactive user account.
+When you hit "Get New Access Token", it will pop up a Quill Interactive form asking for your username & password. Enter a valid Quill Interactive user account & an auth token will be returned.
 
 Further Postman Authorization guidance [here](https://learning.postman.com/docs/sending-requests/authorization/)
 
