@@ -120,17 +120,17 @@ So, given your TenantId, you can extract the "UriName" from that json document a
 
 # Appendix 1: Quick Start with Postman 
 
+Postman handles much of the complexity around this for you, so its a good way to get started quickly.
+
 Works with **Authorization Code Flow** ONLY with [Postman v9.1.3 or above](https://www.postman.com/downloads/)
 
-> Does NOT work with Implicit flow
-
-Postman handles much of the complexity around this for you, so its a good way to get started quickly.
+> NOTE: Does NOT work with Implicit flow
 
 Edit your collection, head to the Authorization tab, select:
 * Type: OAuth 2.0 
 * Add auth data to: Request headers
 
-Then complete the Configure New Token form like this:
+Then complete the "Configure New Token" form like this:
 
 | key | value |
 | --- | --- |
@@ -145,6 +145,8 @@ Then complete the Configure New Token form like this:
 | Scope         | openid crmwebservice interactivewebservice |
 | State         | Can be ignored for testing, but is recommended for Production |
 | Client Authentication   | Send as Basic Auth header |
+
+When you hit "Get New Access Token", it will pop up a Quill Interactive form asking for your username & password, which should be a valid Quill Interactive user account.
 
 Further Postman Authorization guidance [here](https://learning.postman.com/docs/sending-requests/authorization/)
 
