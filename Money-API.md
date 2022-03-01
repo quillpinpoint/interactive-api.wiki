@@ -38,7 +38,8 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | displayCode | str(12) | **Required.** Case code |
 | narrative | str | **Required.** details about the transaction |
 | reference | str | **Required.**  The Bill’s Reference. If using auto-referencing then a value of “AUTO” must be provided, otherwise a custom reference of up to 6 characters can be provided |
-| feeItems | feeItem[] | Optional. Fee items are equivalent to the "Profit Cost" rows (see screenshot above) and consist of { Cost (decimal); vatRateId (char); vatValue (decimal) } if feeItems are provided, all 3 properties are required per item |
+| notes | str | Optional. This is a notes section that can be used for additional information to the cashier for example.
+| feeItems | feeItem[] | Optional. Fee items are equivalent to the "Profit Cost" rows (see screenshot above) and consist of { Cost (decimal); vatRateId (char); vatValue (decimal); FeeEarnerCode (integer) } if feeItems are provided, Cost, VatRate and Vat value properties are required per item. The fee earner ID is optional, if the ID is not provided, the default FE of the display code will be used.|
 | expenseItems | expenseItem[] | Optional. Expense items are equivalent to the "Manage Expenses" rows (see screenshot above) and consist of { date (dateTime); description (str); cost (decimal);  vatRateId (char); vatValue (decimal) } if expenseItems are provided, all properties except date are required per item |
 | disbursementItems | disbursementItem[] | Optional. Disbursement items are equivalent to the "Manage Disbursement" rows (see screenshot above) and consist of { date (dateTime); description (str); cost (decimal);  vatRateId (char); vatValue (decimal) } if disbursementItems are provided, all properties except date are required per item |
 
