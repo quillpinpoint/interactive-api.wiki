@@ -306,10 +306,10 @@ Assuming OrqaCaseId is known:
 https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-time.sh
 
 # TODO:
-* GET /WorkTypeCacheItems?islegalAid={true/false}&FE={fecode}&rateschemecode={rateschemecode}
-* GET /WorkTypes/{fecode}
-* GET /ValidWorkTypes/{FE} which seems to do exactly the same!
-* GET /FeeEarnerValidWorkTypes/{array of FE codes} which is the same but for multiple FEs
+* GET /WorkTypeCacheItems/:feeearnercode?isLegalAid={true/false}&rateschemeCode={rateschemecode}
+* GET /WorkTypes?feeearnercode={FE}
+* GET /ValidWorkTypes?feeearnercode={FE}
+* GET /FeeEarnerValidWorkTypes?orqaId={ID of the case}&feeEarnerCodes={FE}
 
 ## Response
 
