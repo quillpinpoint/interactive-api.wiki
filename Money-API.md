@@ -259,8 +259,12 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 * `GET /Cases/Attributes/Branches`
 * `GET /Cases/Attributes/FeeEarners`
 * `GET /Money/BankAccounts`
+    * `/Money/BankAccounts?active=active`
+    * `/Money/BankAccounts?active=false`
 * `GET /Money/DisbursementCategories`
 * `GET /Money/DisbursementTypes`
+    * `/Money/DisbursementTypes?active=active`
+    * `/Money/DisbursementTypes?active=false`
 * `GET /Money/ExpenseTypes`
 * `GET /Money/Nominals`
 * `GET /Money/PaymentMethods`
