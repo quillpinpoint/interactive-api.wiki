@@ -428,7 +428,7 @@ Status: 500 Fail
   * /Case-Attributes/Fee-Earners (newer slimmed down endpoint containing just code, name , status)
 * GET /Nationalities
 * GET /Partners
-  */case-attributes/Case-Attributes/Partners (newer slimmed down endpoint containing just code, name , status)
+  * /case-attributes/Case-Attributes/Partners (newer slimmed down endpoint containing just code, name , status)
 * GET /Sources
 
 ## Example
