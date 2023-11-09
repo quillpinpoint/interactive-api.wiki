@@ -423,11 +423,12 @@ Status: 500 Fail
 * GET /Branches
 * GET /Countries
 * GET /CaseTypes
-  * /case-attributes/case-types ( newer alternative endpoint returning status)
+  * /Case-Attributes/Case-Types ( newer alternative endpoint returning status)
 * GET /FeeEarners 
-  * /case-attributes/fee-earners (newer slimmed down endpoint containing just code, name , status)
+  * /Case-Attributes/Fee-Earners (newer slimmed down endpoint containing just code, name , status)
 * GET /Nationalities
 * GET /Partners
+  */case-attributes/Case-Attributes/Partners (newer slimmed down endpoint containing just code, name , status)
 * GET /Sources
 
 ## Example
