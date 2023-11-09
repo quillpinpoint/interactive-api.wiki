@@ -45,7 +45,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 
 ## Lookup dependencies
 * VAT Rate Id: `GET /Money/TaxRates`
-* Fee Earner Id : `GET /Cases/Attributes/FeeEarners`
+* Fee Earner Id (Code) : `GET /Case-Attributes/Fee-Earners` ( Retrieved from the CRM API )
 
 ## Example
  - https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/post-bill.sh
@@ -257,8 +257,8 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 
 # Lookup endpoints
 
-* `GET /Cases/Attributes/Branches`
-* `GET /Cases/Attributes/FeeEarners`
+* `GET /quillapi5/Branches` ( This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation)
+* `GET /quillapi5/Case-Attributes/Fee-Earners` ( This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation)
 * `GET /Money/BankAccounts`
     * `/Money/BankAccounts?active=active`
     * `/Money/BankAccounts?active=false`
@@ -275,7 +275,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-a
 ## Examples
 
 ```
-curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Cases/Attributes/FeeEarners/' \
+curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Money/BankAccounts' \
 --header 'Accept: application/json' \
 --header 'Authorization: Bearer {token}'
 ```
