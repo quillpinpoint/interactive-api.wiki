@@ -306,7 +306,7 @@ Assuming OrqaCaseId is known:
 https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api/create-time.sh
 
 # Lookups:
-* GET /WorkTypeCacheItems/:feeearnercode?isLegalAid={true/false}&rateschemeCode={rateschemecode}
+* GET /WorkTypeCacheItems/{FE}?isLegalAid={true/false}&rateschemeCode={rateschemecode}
 * GET /WorkTypes?feeearnercode={FE}
 * GET /ValidWorkTypes?feeearnercode={FE}
 * GET /FeeEarnerValidWorkTypes?orqaId={ID of the case}&feeEarnerCodes={FE}
