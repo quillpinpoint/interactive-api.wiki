@@ -92,7 +92,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | - sortCode | str | bank sortcode. If accountNumber and sortCode are provided, a Payment Destination of "Domestic" is assumed  |
 | - iban | str | Net amount. if iban and bicCode | 
 | - bicCode | str | Total (gross) amount. Required if account type = "Supplier" |
-| - paymentReference | str(18) | Total (gross) amount. Required if account type = "Supplier" |
+| - paymentReference | str(18) | "Reference supplied to the Bank" |
 | narrative | str(200) | **Required.** details about the transaction |
 | notes | str | notes about the transaction |
 
@@ -152,7 +152,7 @@ The screenshot below shows which fields are expected (see the "Parameters" secti
 | - sortCode | str | bank sortcode. If accountNumber and sortCode are provided, a Payment Destination of "Domestic" is assumed  |
 | - iban | str | Net amount. if iban and bicCode | 
 | - bicCode | str | Total (gross) amount. Required if account type = "Supplier" |
-| - paymentReference | str(18) | Total (gross) amount. Required if account type = "Supplier" |
+| - paymentReference | str(18) | Reference supplied to the Bank |
 | narrative | str(200) | **Required.** details about the transaction |
 | notes | str | notes about the transaction |
 
