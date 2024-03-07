@@ -320,9 +320,9 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api
 
 These two endpoints allows integrators to get a list of Clients or Cases created since a given datetime & are typically used by integrators who need to synchronise clients/cases created within Quill with another system.
 
-`GET /Clients/Changed/?since={datetime}`
+`GET /clients-changed/?since={datetime}`
 
-`GET /Cases/Changed/?since={datetime}`
+`GET /cases-changed/?since={datetime}`
 
 Where {datetime} is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format e.g. `yyyy-MM-ddThh:mm:ssZ` or `yyyy-MM-ddThh:mm:ss+1:00`
 
