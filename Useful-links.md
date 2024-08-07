@@ -1,8 +1,8 @@
-## Navigating your users back to Quill Interactive Cloud
+## Navigating your users back to Unity
 
-You can use these links to quickly navigate your users back to the Quill Interactive Cloud App
+You can use these links to quickly navigate your users back to the Unity App
 
-> Users must be authenticated in Quill for best results e.g. keep the Quill Interactive App open in the browser after login
+> Users must be authenticated in Unity for best results e.g. keep the Unity App open in the browser after login
 
 
 | Description | URL |
