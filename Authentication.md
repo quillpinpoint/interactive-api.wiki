@@ -1,12 +1,12 @@
 # Getting started
 
-Before you can get started with any of Quill’s APIs, we need to register your Application within our Authentication service but, before we can do that, you need to tell us which "auth flow" is suitable for you.
+Before you can get started with any of Unity's APIs, we need to register your Application within our Authentication service but, before we can do that, you need to tell us which "auth flow" is suitable for you.
 
-This document describes how Quill’s authentication works and the auth flows we provide. Once you have decided which is appropriate for your needs, please [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
+This document describes how Unity's authentication works and the auth flows we provide. Once you have decided which is appropriate for your needs, please [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
 # Introduction
 
-Requests to all Quill APIs are made via HTTPS and each request must be authenticated with a User's Bearer token, which must be included inside the Authorization header. 
+Requests to all Unity APIs are made via HTTPS and each request must be authenticated with a User's Bearer token, which must be included inside the Authorization header. 
 
 Here’s a curl example that returns a list of "Fee Earners" from our CRM API, where {token} must be replaced with a valid bearer token, and {tenantId} must be replaced with a valid Tenant Identifier (which is unique to each Law Firm):
 
@@ -19,13 +19,13 @@ curl --location --request GET 'https://api.{quill-domain}/quillapi5/feeearners' 
 
 ## Terminology & Quirks
 
-As alluded to above, at Quill, we use the term "Tenant" to refer to our clients. We generate unique TenantId’s for each Law Firm. We will provide you with our mutual client’s TenantId, which you must include in CRM API requests as per the example above.
+As alluded to above, at Unity, we use the term "Tenant" to refer to our clients. We generate unique TenantId’s for each Law Firm. We will provide you with our mutual client’s TenantId, which you must include in CRM API requests as per the example above.
 
 > PLEASE NOTE: For legacy reasons, the TenantId is sent in a header called "ClientId" which should not be confused with your Application’s “client_id” which identifies your app and is required to get a bearer token.
 
 # Getting a bearer token
 
-Quill’s authentication model is an implementation of OpenID Connect (based on OAuth 2.0) & there are many third party frameworks/libraries available for popular programming environments. We strongly **recommend you use a mature and well tested library for your platform** rather than hand crafting your own "OAUTH client".
+Unity's authentication model is an implementation of OpenID Connect (based on OAuth 2.0) & there are many third party frameworks/libraries available for popular programming environments. We strongly **recommend you use a mature and well tested library for your platform** rather than hand crafting your own "OAUTH client".
 
 We offer two "flow" options for obtaining bearer tokens: **Authorization Code Flow** or **Implicit Flow**. Only you can decide which one is appropriate based on the architecture of your Application. Once you have decided which flow meets your needs, please complete our form so we can [register your App](https://github.com/quillpinpoint/interactive-api/wiki/Register-your-App)
 
@@ -45,9 +45,9 @@ Once we register your App for this flow, we will provide you with:
 
 | var | Description |
 | --- | ----------- |
-| client_id     | A unique key that identifies your App to Quill |
+| client_id     | A unique key that identifies your App to Unity |
 | client_secret | Keep this secure. It must be kept server-side and never leaked to the client app or made public |
-| scope         | To tell our systems which Quill APIs your token is authorized to access |
+| scope         | To tell our systems which Unity APIs your token is authorized to access |
 
 Given those values & your own redirect uri, you can use an OAuth library to make the necessary series of requests to: a) get a code (with user interaction); and b) exchange the code for an access & refresh token. Appendix 1 provides an example using Postman.
 
@@ -65,8 +65,8 @@ Once you have decided you require Implicit Flow and completed our register your 
 
 | var | Description |
 | --- | ----------- |
-| client_id     | A unique key that identifies your App to Quill |
-| scope         | To tell our systems which Quill APIs your token is authorized to access |
+| client_id     | A unique key that identifies your App to Unity |
+| scope         | To tell our systems which Unity APIs your token is authorized to access |
 | redirect_uri  | Although not required for implicit flow, you must send this value (where "oob" means "out of bounds") oob://localhost/data |
 
 Once again, we strongly recommend you use mature and trusted third party libraries to handle these OAUTH2 authentication flows.
@@ -132,7 +132,7 @@ Then complete the "Configure New Token" form like this:
 
 | key | value |
 | --- | --- |
-| Token Name | quill |
+| Token Name | Unity |
 | Grant type    | Authorization Code |
 | Callback URL  | https://app.getpostman.com/oauth2/callback |
 |               | Check "Authorize using browser" |
@@ -144,7 +144,7 @@ Then complete the "Configure New Token" form like this:
 | State         | Can be ignored for testing, but is recommended for Production |
 | Client Authentication   | Send as Basic Auth header |
 
-Once you have completed the form, hit "Get New Access Token" & a Quill Interactive login form will pop up. Enter a valid Quill Interactive username/ password, & a bearer token will be returned, which you can then use in further API requests.
+Once you have completed the form, hit "Get New Access Token" & a Unity login form will pop up. Enter a valid Unity username/ password, & a bearer token will be returned, which you can then use in further API requests.
 
 Further Postman Authorization guidance [here](https://learning.postman.com/docs/sending-requests/authorization/)
 
