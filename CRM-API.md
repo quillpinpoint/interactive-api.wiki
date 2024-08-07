@@ -19,11 +19,11 @@ This API was designed prior to REST becoming popular, so although the data paylo
 
 # Create a New Client
 
-The `/Clients` endpoint allows integrators to mimic the same functionality as the create new client screens in Interactive. It supports creation of Individuals, Groups (e.g. Mr & Mrs), & Companies, with associated contacts, addresses & phone numbers.
+The `/Clients` endpoint allows integrators to mimic the same functionality as the create new client screens in Unity. It supports creation of Individuals, Groups (e.g. Mr & Mrs), & Companies, with associated contacts, addresses & phone numbers.
 
 This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
 
-![i3-client-summary](https://user-images.githubusercontent.com/1309162/105723175-64d0df80-5f1e-11eb-9f88-90d0e02aa451.png)
+![i3-client-summary](https://github.com/user-attachments/assets/9453aa63-8513-42eb-807d-808d195114df)
 
 **_TIP: it is also possible to create a Case (or Cases) whilst creating a new Client, within the same_**
 **_request._**
@@ -211,7 +211,7 @@ You should store these Id’s against the equivalent entity in your own CMS for 
 
 The `/Cases` endpoint allows integrators to mimic the same functionality as the create new case screens in Interactive. It supports creation of non-legal aid cases only & financial data is NOT supported in this API (see Money API for that).
 
-![i3-case-summary](https://user-images.githubusercontent.com/1309162/105723164-61d5ef00-5f1e-11eb-8a44-90b5994b4265.png)
+![i3-case-summary](https://github.com/user-attachments/assets/bf226b24-2a06-4e32-a3b7-533b84cad18a)
 
 ## Lookup dependencies
 * Branches
@@ -252,7 +252,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api
 ##  Description
 The `/Archive` endpoint allows integrators to mimic the same functionality as the Case Archive screen in Interactive.
 This screenshot shows some of the fields expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
-![i3-archiving](https://user-images.githubusercontent.com/1309162/105722903-0e63a100-5f1e-11eb-9a08-c8802f934104.png)
+![i3-archiving](https://github.com/user-attachments/assets/87cfae54-de61-4124-bcd9-19a103d162c3)
 
 
 ## `POST /Archive` endpoint & parameters
@@ -279,7 +279,7 @@ https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/crm-api
 The `/TimeRecording` endpoint allows an integrator to mimic the same functionality as the record time screens in Interactive.
 This screenshot shows which fields are expected by the API (see the “Parameters” section below to see how the data in these fields needs to be provided).
 
-![i3-time](https://user-images.githubusercontent.com/1309162/105723183-67333980-5f1e-11eb-805d-dcfc414bfe47.png)
+![i3-time](https://github.com/user-attachments/assets/68306a3b-e347-4f60-b436-16c0feab3274)
 
 Lookup dependencies
 * FeeEarners
