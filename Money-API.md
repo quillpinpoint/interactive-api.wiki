@@ -29,7 +29,7 @@ Un-supported areas of the Bill are:
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
-![money-bills](https://user-images.githubusercontent.com/1309162/111624151-39ae9200-87e3-11eb-888b-afc739cebcfc.png)
+![money-bills](https://github.com/user-attachments/assets/b8ee41a6-bb3b-43e0-8cd5-931b406f35c7)
 
 ## `POST /api/{tenant-uri}/money/bills/`
 
@@ -64,7 +64,7 @@ The `/Office/Debits` endpoint allows integrators to mimic the same functionality
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
-![money-office-debits](https://user-images.githubusercontent.com/1309162/111624204-4cc16200-87e3-11eb-84e3-5fca2c7a2600.png)
+![money-office-debits](https://github.com/user-attachments/assets/94de5f5d-a0c4-4602-88b8-bc7643043715)
 
 ## `POST /api/{tenant-uri}/money/office/debits/`
 
@@ -129,7 +129,7 @@ The `/Client/Debits` endpoint allows integrators to mimic the Client Debit Echit
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
-![money-client-debits](https://user-images.githubusercontent.com/1309162/111624334-74182f00-87e3-11eb-90a6-c50ebaa63731.png)
+![money-client-debits](https://github.com/user-attachments/assets/d30031c8-8d6a-45a8-a7ff-839b75281c6e)
 
 ## Lookup dependencies
 
@@ -177,7 +177,8 @@ The `/Office/Credits` endpoint allows integrators to mimic the same functionalit
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
-![money-office-credits](https://user-images.githubusercontent.com/1309162/111624388-86926880-87e3-11eb-9bfb-b7ac13b49bba.png)
+![money-office-credits](https://github.com/user-attachments/assets/08b2d333-290a-45d0-a04c-25b8990ba787)
+
 
 ## `POST /api/{tenant-uri}/money/office/credits/`
 
@@ -222,7 +223,8 @@ The `/Client/Credits` endpoint allows integrators to mimic the same functionalit
 
 The screenshot below shows which fields are expected (see the "Parameters" section below to see how the data in these fields needs to be provided)
 
-![money-client-credits](https://user-images.githubusercontent.com/1309162/111624433-9611b180-87e3-11eb-891c-e43a526763d0.png)
+![money-client-credits](https://github.com/user-attachments/assets/ef6e1f19-1ab8-465b-8456-ad5066c73dd7)
+
 
 ## `POST /api/{tenant-uri}/money/client/credits/`
 
