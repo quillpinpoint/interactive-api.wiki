@@ -306,8 +306,6 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 
 ## `GET /api/{{tenantName}}/case/{{caseId}}/ledger/office`
 
-## `?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
-
 ## **Path Parameters**
 
 | Parameter | Type | Description | Example |
@@ -326,6 +324,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | `pageSize` | `int` | Number of records to return per page (100 max) | e.g. `100` |
 | `page` | `int` | Page number for paginated results | e.g. `1` |
 
+* Example Parameters - `?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
 
 ## **Reference Mappings**
 
