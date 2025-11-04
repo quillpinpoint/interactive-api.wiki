@@ -9,6 +9,7 @@ The Money API provides integrators with the following features:
 * Create Client Debit e.g. disbursement / expense paid out of Client
 * Create Office Credit e.g. funds received to pay a bill
 * Create Client Credit e.g. mortgage lender funds received to client
+* Get Case Ledgers Transactions e.g. Office , Client , Deposit & Time
 
 Only POST methods are supported i.e. you can only create new items. You cannot update (PUT) or delete (DELETE) via this API. So, any updates or deletes can be managed manually by the user within the Unity UI.
 
@@ -287,6 +288,66 @@ curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Money/T
 --header 'Accept: application/json' \
 --header 'Authorization: Bearer {token}'
 ```
+---
+
+# Ledgers - Office , Client , Deposit & Time
+
+The `ledgers` endpoint allows integrators to mimic the same functionality as the ledgers pages within Unity
+
+The screenshot below is an example of how we display ledgers within our web application and could be used as a guide on how to structure the JSON response in your UI. 
+
+```
+curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{caseId}/ledger/office \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer {token}'
+```
+
+## `GET {{baseUrl}}/api/{{tenantName}}/case/{{caseId}}/ledger/office?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
+
+## **Path Parameters**
+
+| Parameter | Type | Description | Example |
+|------------|------|--------------|----------|
+| `caseId` | `str (25)` | Unique "ORQA" ID of the case | `2025-01-01_YK6C-0VPH-M3T1` |
+| `ledgerType` | `string` | Type of ledger to fetch. One of: `office`, `client`, `deposit`, `time` | `client` |
+
+
+## **Query Parameters**
+
+| Parameter | Type | Description | Allowed Values / Example |
+|------------|------|--------------|---------------------------|
+| `includeEchits` | `boolean` | Whether to include e-chits (uncommitted transations) in the response | `true` or `false` |
+| `period` | `str` | Defines the time range for the ledger data | `all`, `Last12Months`, `Last6Months`, `Last2Months` |
+| `orderBy` | `str` | Determines sorting of results (Post by default) | `posted`, `postedNewest`, `date`, `reference`, `Narrative` |
+| `pageSize` | `int` | Number of records to return per page (100 max) | e.g. `100` |
+| `page` | `int` | Page number for paginated results | e.g. `1` |
+
+
+## **Reference Mappings**
+
+### **Order By Options**
+
+| Key | API Value | Description |
+|-----|------------|-------------|
+| `posted` | `posted` | Order by posted sequence |
+| `newestPosted` | `postedNewest` | Order by posted date (descending) |
+| `date` | `date` | Order by transaction date |
+| `ref` | `reference` | Order by reference number |
+| `narrative` | `Narrative` | Order by narrative text |
+
+### **Period Options**
+
+| Key | API Value | Description |
+|-----|------------|-------------|
+| `all` | `all` | Include all time |
+| `year` | `Last12Months` | Last 12 months of data |
+| `six` | `Last6Months` | Last 6 months of data |
+| `two` | `Last2Months` | Last 2 months of data |
+
+---
+
+
+
 
 ***
 END
