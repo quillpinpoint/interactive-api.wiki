@@ -290,11 +290,13 @@ curl --location --request GET 'https://i3.{quill-domain}/api/{tenantUri}/Money/T
 ```
 ---
 
-# Ledgers - Office , Client , Deposit & Time
+# Ledgers - Office , Client , Deposit 
 
 The `ledgers` endpoint allows integrators to mimic the same functionality as the ledgers pages within Unity
 
 The screenshot below is an example of how we display ledgers within our web application and could be used as a guide on how to structure the JSON response in your UI. 
+
+![Ledgers Example](https://github.com/user-attachments/assets/959c3e25-8da4-45c2-b021-f94a1caeaaf4)
 
 ```
 curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{caseId}/ledger/office \
@@ -302,14 +304,16 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 --header 'Authorization: Bearer {token}'
 ```
 
-## `GET {{baseUrl}}/api/{{tenantName}}/case/{{caseId}}/ledger/office?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
+## `GET /api/{{tenantName}}/case/{{caseId}}/ledger/office`
+
+## `?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
 
 ## **Path Parameters**
 
 | Parameter | Type | Description | Example |
 |------------|------|--------------|----------|
 | `caseId` | `str (25)` | Unique "ORQA" ID of the case | `2025-01-01_YK6C-0VPH-M3T1` |
-| `ledgerType` | `string` | Type of ledger to fetch. One of: `office`, `client`, `deposit`, `time` | `client` |
+| `ledgerType` | `string` | Type of ledger. One of: `office`, `client`, `deposit`, `time` | `client` |
 
 
 ## **Query Parameters**
@@ -344,10 +348,17 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | `six` | `Last6Months` | Last 6 months of data |
 | `two` | `Last2Months` | Last 2 months of data |
 
+
+# Lookup Endpoints 
+
+ * `GET /quillapi5/Cases/SMI0011` ( This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation) use this request to return the OrqaID of the case. Example "OrqaId": "2025-01-01_YK6C-0VPH-M3T1"
+
+#### CRM Documentation - https://github.com/quillpinpoint/interactive-api/wiki/CRM-API#case-object-returned
 ---
 
+# Ledgers - Time
 
-
+TBC
 
 ***
 END
