@@ -311,7 +311,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | Parameter | Type | Description | Example |
 |------------|------|--------------|----------|
 | `caseId` | `str (25)` | Unique "ORQA" ID of the case | `2025-01-01_YK6C-0VPH-M3T1` |
-| `ledgerType` | `string` | Type of ledger. One of: `office`, `client`, `deposit`, `time` | `client` |
+| `ledgerType` | `string` | Type of ledger. One of: `office`, `client`, `deposit` | `client` |
 
 
 ## **Query Parameters**
@@ -357,7 +357,83 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 
 # Ledgers - Time
 
-TBC
+The `ledgers` endpoint allows integrators to mimic the same functionality as the ledgers pages within Unity. The Time ledger is slightly different to the Office , Client & Deposit ledgers hence the need for its own section. 
+
+The screenshot below is an example of how we display time ledgers within our web application and could be used as a guide on how to structure the JSON response in your UI. 
+
+![Time Ledger](https://github.com/user-attachments/assets/e7ed8c49-66a1-4542-9831-44da049b1b3a)
+
+```
+curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{caseId}/ledger/time\
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer {token}'
+```
+
+## `GET /api/{{tenantName}}/case/{{caseId}}/ledger/time`
+
+## **Path Parameters**
+
+| Parameter | Type | Description | Example |
+|------------|------|--------------|----------|
+| `caseId` | `str (25)` | Unique "ORQA" ID of the case | `2025-01-01_YK6C-0VPH-M3T1` |
+
+## **Query Parameters**
+
+| Parameter | Type | Description | Allowed Values / Example |
+|------------|------|--------------|---------------------------|
+| `period` | `str` | Defines the time range for the ledger data | `all`, `Last12Months`, `Last6Months`, `Last2Months` |
+| `status` | `str` | Filters the ledger entries by status | `all`, `allIncludePending`, `billedOnly`, `writeOffsOnly`, `wipOnly` |
+| `pageSize` | `int` | Number of records to return per page | e.g. `100` |
+| `page` | `int` | Page number for paginated results | e.g. `1` |
+| `orderBy` | `str` | Determines sorting of results | `posted`, `postedNewest`, `date`, `attendenceCode`, `feeEarner` |
+
+* Example Parameters - `?status=allIncludePending&period=all&orderBy=posted&pageSize=100&page=1' `
+
+---
+
+### **Order By Options**
+
+| Key | API Value | Description |
+|-----|------------|-------------|
+| `posted` | `posted` | Order by posted sequence |
+| `newest` | `postedNewest` | Order by posted date (descending) |
+| `date` | `date` | Order by transaction date |
+| `OrderByType` | `attendenceCode` | Order by attendance code |
+| `feeEarner` | `feeEarner` | Order by fee earner |
+
+---
+
+### **Period Options**
+
+| Key | API Value | Description |
+|-----|------------|-------------|
+| `all` | `all` | Include all time |
+| `year` | `Last12Months` | Last 12 months of data |
+| `six` | `Last6Months` | Last 6 months of data |
+| `two` | `Last2Months` | Last 2 months of data |
+
+---
+
+### **Status Options**
+
+| Key | API Value | Description |
+|-----|------------|-------------|
+| `all` | `all` | Show all ledger entries |
+| `allIncludePending` | `allIncludePending` | Include all entries, including pending time entries |
+| `billed` | `billedOnly` | Show billed-only items |
+| `writeoffs` | `writeOffsOnly` | Show write-offs only |
+| `wip` | `wipOnly` | Show work-in-progress entries only |
+
+A pending time entry is a piece of time that is not yet submitted to the ledgers , the result with have a empty postedId and only a PendingId
+
+---
+
+# Lookup Endpoints 
+
+ * `GET /quillapi5/Cases/SMI0011` ( This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation) use this request to return the OrqaID of the case. Example "OrqaId": "2025-01-01_YK6C-0VPH-M3T1"
+
+#### CRM Documentation - https://github.com/quillpinpoint/interactive-api/wiki/CRM-API#case-object-returned
+---
 
 ***
 END
