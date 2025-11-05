@@ -304,7 +304,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 --header 'Authorization: Bearer {token}'
 ```
 
-## `GET /api/{{tenantName}}/case/{{caseId}}/ledger/office`
+## `GET /api/{{tenantName}}/case/{{caseId}}/ledger/{{ledgerType}}`
 
 ## **Path Parameters**
 
@@ -321,7 +321,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | `includeEchits` | `boolean` | Whether to include e-chits (uncommitted transations) in the response | `true` or `false` |
 | `period` | `str` | Defines the time range for the ledger data | `all`, `Last12Months`, `Last6Months`, `Last2Months` |
 | `orderBy` | `str` | Determines sorting of results (Post by default) | `posted`, `postedNewest`, `date`, `reference`, `Narrative` |
-| `pageSize` | `int` | Number of records to return per page (100 max) | e.g. `100` |
+| `pageSize` | `int` | Number of records to return per page (100 max) | e.g. `10`,`25`,`50`,`100` |
 | `page` | `int` | Page number for paginated results | e.g. `1` |
 
 * Example Parameters - `?includeEchits=true&period=all&orderBy=posted&pageSize=100&page=1`
@@ -347,10 +347,13 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | `six` | `Last6Months` | Last 6 months of data |
 | `two` | `Last2Months` | Last 2 months of data |
 
+# Example 
+
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-OCD-ledgers
 
 # Lookup Endpoints 
 
- * `GET /quillapi5/Cases/SMI0011` ( This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation) use this request to return the OrqaID of the case. Example "OrqaId": "2025-01-01_YK6C-0VPH-M3T1"
+ * `GET /quillapi5/Cases/SMI0011` (This is a CRM API endpoint so please structure your request the same as the lookups in CRM documentation) use this request to return the OrqaID of the case. Example "OrqaId": "2025-01-01_YK6C-0VPH-M3T1"
 
 #### CRM Documentation - https://github.com/quillpinpoint/interactive-api/wiki/CRM-API#case-object-returned
 ---
@@ -383,7 +386,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 |------------|------|--------------|---------------------------|
 | `period` | `str` | Defines the time range for the ledger data | `all`, `Last12Months`, `Last6Months`, `Last2Months` |
 | `status` | `str` | Filters the ledger entries by status | `all`, `allIncludePending`, `billedOnly`, `writeOffsOnly`, `wipOnly` |
-| `pageSize` | `int` | Number of records to return per page | e.g. `100` |
+| `pageSize` | `int` | Number of records to return per page | e.g. `10`,`25`,`50`,`100` |
 | `page` | `int` | Page number for paginated results | e.g. `1` |
 | `orderBy` | `str` | Determines sorting of results | `posted`, `postedNewest`, `date`, `attendenceCode`, `feeEarner` |
 
@@ -427,6 +430,9 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 A pending time entry is a piece of time that is not yet submitted to the ledgers , the result with have a empty postedId and only a PendingId
 
 ---
+# Example
+
+https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-time-ledger
 
 # Lookup Endpoints 
 
