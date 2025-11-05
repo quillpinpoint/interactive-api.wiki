@@ -347,7 +347,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 | `six` | `Last6Months` | Last 6 months of data |
 | `two` | `Last2Months` | Last 2 months of data |
 
-# Example 
+## Example 
 
 https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-OCD-ledgers
 
@@ -430,7 +430,7 @@ curl --location -- GET 'https://i3.{quill-domain}.com/api/{tenantUri}/case/{case
 A pending time entry is a piece of time that is not yet submitted to the ledgers , the result with have a empty postedId and only a PendingId
 
 ---
-# Example
+## Example
 
 https://github.com/quillpinpoint/interactive-api/blob/main/curl-examples/money-api/get-time-ledger
 
